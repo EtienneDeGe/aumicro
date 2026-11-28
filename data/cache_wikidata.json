@@ -627,6 +627,7 @@
   "politique": false,
   "qid": "Q139592055"
  },
+ "v2:august debouzy": null,
  "v2:aurelie trouve": {
   "description": "femme politique et militante altermondialiste française",
   "fonction_publique": true,
@@ -743,6 +744,7 @@
   "politique": true,
   "qid": "Q127275063"
  },
+ "v2:bourdin media": null,
  "v2:british academy": null,
  "v2:bruno belin": {
   "description": "homme politique français",
@@ -827,6 +829,14 @@
   "photo_fichier": "20260217-P1380221 Rodwell Charles Wikipedia.jpg",
   "politique": true,
   "qid": "Q112518535"
+ },
+ "v2:charlotte arnould": {
+  "description": "comédienne, danseuse et pianiste française",
+  "fonction_publique": false,
+  "nom": "Charlotte Arnould",
+  "photo_fichier": null,
+  "politique": false,
+  "qid": "Q118138898"
  },
  "v2:christophe bechu": {
   "description": "homme politique français",
@@ -1040,6 +1050,14 @@
   "photo_fichier": null,
   "politique": false,
   "qid": "Q14902295"
+ },
+ "v2:elsa vidal": {
+  "description": "journaliste française",
+  "fonction_publique": false,
+  "nom": "Elsa Vidal",
+  "photo_fichier": "Elsa Vidal (born 1974) in the video 'Elsa Vidal - Que pensent les Russes'.png",
+  "politique": false,
+  "qid": "Q111810449"
  },
  "v2:emil cioran": null,
  "v2:emilie lanez": {
@@ -2054,6 +2072,7 @@
   "politique": true,
   "qid": "Q30339229"
  },
+ "v2:los angeles": null,
  "v2:louis aliot": {
   "description": "avocat et homme politique français",
   "fonction_publique": true,
@@ -2536,6 +2555,7 @@
   "politique": true,
   "qid": "Q62616094"
  },
+ "v2:pedro pascal": null,
  "v2:philippe baptiste": {
   "description": "ingénieur, chercheur et homme politique français",
   "fonction_publique": true,
@@ -2881,6 +2901,14 @@
   "politique": false,
   "qid": "Q107451704"
  },
+ "v2:sylvain maillard": {
+  "description": "homme politique français",
+  "fonction_publique": true,
+  "nom": "Sylvain Maillard",
+  "photo_fichier": "Sylvain-Maillard (cropped).jpg",
+  "politique": true,
+  "qid": "Q30239185"
+ },
  "v2:sylvie goulard": {
   "description": "femme politique française",
   "fonction_publique": true,
@@ -2983,6 +3011,7 @@
   "qid": "Q108618483"
  },
  "v2:tom laperche navigateur vous": null,
+ "v2:tony gilroy": null,
  "v2:tour de lombardie": null,
  "v2:tristan seguela": {
   "description": "réalisateur français",
