@@ -1,0 +1,15 @@
+{
+  "name": "Au Micro",
+  "short_name": "Au Micro",
+  "description": "Les invités politiques des radios et télés, jour par jour.",
+  "start_url": "/aumicro/",
+  "scope": "/aumicro/",
+  "display": "standalone",
+  "background_color": "#F3F6F7",
+  "theme_color": "#0E7C6B",
+  "lang": "fr",
+  "icons": [
+    {"src": "icone-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icone-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
