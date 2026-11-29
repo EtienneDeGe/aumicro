@@ -1,0 +1,20 @@
+[
+  {
+    "heure": "21:00",
+    "emission": "e1-objectif-elysee",
+    "personne": "eric-zemmour",
+    "fonction": "Journaliste",
+    "ecouter": null,
+    "voir": "https://www.youtube.com/watch?v=LoXVLCQlOFw",
+    "statut": "confirme"
+  },
+  {
+    "heure": "21:50",
+    "emission": "bfm-100-mabrouk",
+    "personne": "benoit-payan",
+    "fonction": "Maire de Marseille",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/bdf35f33-f946-45fe-8382-d2b59b2c2b83/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=bdf35f33-f946-45fe-8382-d2b59b2c2b83&category=News&episode_published_at=2026-11-26T20%3A53%3A56&episode_title=Payan+%3A+%22Des+ordres+donn%C3%A9s+pour+lib%C3%A9rer+les+pilleurs%22+%E2%80%93+26%2F11&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
+  }
+]

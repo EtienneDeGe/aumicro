@@ -77,6 +77,12 @@
     "credit_photo": "Nicolas Kovarik - European Commission, CC BY 4.0, Wikimedia Commons",
     "wikidata": "Q62077623"
   },
+  "august-debouzy": {
+    "nom": "August Debouzy",
+    "photo": null,
+    "credit_photo": null,
+    "wikidata": null
+  },
   "aurelie-trouve": {
     "nom": "Aurélie Trouvé",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Meeting_d%27Aur%C3%A9lie_Trouv%C3%A9.jpg?width=240",
@@ -1081,6 +1087,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/St%C3%A9phanie_Rist.jpg?width=240",
     "credit_photo": "Antoine Lamielle, CC BY-SA 4.0, Wikimedia Commons",
     "wikidata": "Q30339281"
+  },
+  "sylvain-maillard": {
+    "nom": "Sylvain Maillard",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sylvain-Maillard_%28cropped%29.jpg?width=240",
+    "credit_photo": "Lionel Barbe, CC BY-SA 4.0, Wikimedia Commons",
+    "wikidata": "Q30239185"
   },
   "sylvie-goulard": {
     "nom": "Sylvie Goulard",
