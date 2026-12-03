@@ -1,0 +1,93 @@
+[
+  {
+    "heure": "07:30",
+    "emission": "ps-bonjour",
+    "personne": "thierry-cozic",
+    "fonction": "Sénateur (Socialistes) de la Sarthe et président de la commission des finances du Sénat",
+    "ecouter": "https://shows.acast.com/bonjour-chez-vous/episodes/6b0e9df24877b70392810487",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:40",
+    "emission": "rtl-invite-7h40",
+    "personne": "henri-guaino",
+    "fonction": "Ancien conseiller spécial de Nicolas Sarkozy",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/797bfc4f-2ee1-4d91-89c3-649f729555b4.mp3?_=1796108581",
+    "voir": "https://www.youtube.com/watch?v=kZAWboh1zuQ",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:13",
+    "emission": "e1-grande-interview",
+    "personne": "fabien-roussel",
+    "fonction": "Candidat communiste à la présidentielle",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/435dc38d-c9cb-4ee8-8ebb-c2b201828b16.mp3?_=1796111155&ps=7dd2a532-d19a-46bb-9ac7-a5eefff10b62",
+    "voir": "https://www.youtube.com/watch?v=f4F_nt4zPGY",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:20",
+    "emission": "inter-8h20",
+    "personne": "marylise-leon",
+    "fonction": "Secrétaire générale de la CFDT",
+    "ecouter": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/l-invite-de-8h20-le-grand-entretien-du-mardi-01-decembre-2026-7356415",
+    "voir": "https://www.youtube.com/watch?v=yewaWcMzgWo",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:25",
+    "emission": "lci-interview",
+    "personne": "bruno-le-maire",
+    "fonction": "Ancien ministre de l’Économie",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/878373f7-2619-4d17-ba73-55f56868381a.mp3?_=1796126978",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "fi-830",
+    "personne": "jean-noel-barrot",
+    "fonction": "Ministre des Affaires étrangères",
+    "ecouter": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/la-droite-au-pouvoir-en-espagne-nicolas-sarkozy-re-condamne-jean-luc-melenchon-et-l-etranger-le-8h30-franceinfo-de-jean-noel-barrot_8285651.html",
+    "voir": "https://www.youtube.com/watch?v=IVcTSLDNEgA",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "rmc-face-a-face",
+    "personne": "eric-ciotti",
+    "fonction": "Maire de Nice",
+    "ecouter": "https://altice.simplecastaudio.com/758a36a0-c188-43d5-a887-6d2a055fd5fe/episodes/3439c3ac-77f4-4d2a-a6ae-72cba4db1d31/audio/128/default.mp3?aid=rss_feed&awCollectionId=758a36a0-c188-43d5-a887-6d2a055fd5fe&awEpisodeId=3439c3ac-77f4-4d2a-a6ae-72cba4db1d31&category=News%2CSociety+%26+Culture&episode_published_at=2026-12-01T07%3A56%3A25&episode_title=Face+%C3%A0+Face+%3A+%C3%89ric+Ciotti+-+01%2F12&feed=0H53ly_3&network=&podcast_title=Face+%C3%A0+Face+",
+    "voir": "https://www.youtube.com/watch?v=qHshaUvc4bk",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "sud-invite-politique",
+    "personne": "franck-riester",
+    "fonction": "Maire de Coulommiers, ancien Ministre et co-directeur de la campagne de Gabriel Attal",
+    "ecouter": "https://www.sudradio.fr/emission/le-petit-dejeuner-politique-sudradio-787",
+    "voir": "https://www.youtube.com/watch?v=6f05mPTnOfU",
+    "statut": "confirme",
+    "animateur": "Jacques Cardoze"
+  },
+  {
+    "heure": "11:00",
+    "emission": "rmc-face-aux-gg",
+    "personne": "fabien-roussel",
+    "fonction": "Candidat communiste à la présidentielle",
+    "ecouter": "https://altice.simplecastaudio.com/75a38262-4f24-43a2-bee5-e3ce74641d20/episodes/92ba1173-14d5-4fda-b281-993c03366891/audio/128/default.mp3?aid=rss_feed&awCollectionId=75a38262-4f24-43a2-bee5-e3ce74641d20&awEpisodeId=92ba1173-14d5-4fda-b281-993c03366891&category=News&episode_published_at=2026-12-01T09%3A58%3A43&episode_title=Fabien+Roussel+face+aux+GG+-+01%2F12&feed=MBdw4Qrw&network=&podcast_title=Les+Grandes+Gueules",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "22:10",
+    "emission": "bfm-100-mabrouk",
+    "personne": "jean-philippe-tanguy",
+    "fonction": "Député RN de la Somme, président délégué du groupe à l'Assemblée nationale",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/a94e1312-d041-4304-80eb-5a4b281b1513/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=a94e1312-d041-4304-80eb-5a4b281b1513&category=News&episode_published_at=2026-12-01T21%3A11%3A41&episode_title=Jean-Philippe+Tanguy+invit%C3%A9+de+Sonia+Mabrouk+%E2%80%93+01%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": "https://www.youtube.com/watch?v=4HwHgf8nA-U",
+    "statut": "confirme"
+  }
+]

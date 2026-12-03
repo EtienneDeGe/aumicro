@@ -413,6 +413,7 @@
   "politique": true,
   "qid": "Q107316188"
  },
+ "v2:alex vizorek": null,
  "v2:alexandre arcady": {
   "description": "réalisateur français",
   "fonction_publique": false,
@@ -461,6 +462,14 @@
   "photo_fichier": "Amin Maalouf.jpg",
   "politique": false,
   "qid": "Q115243"
+ },
+ "v2:amine kessaci": {
+  "description": "militant politique français",
+  "fonction_publique": false,
+  "nom": "Amine Kessaci",
+  "photo_fichier": "Amine Kessaci 2024-rev1.jpg",
+  "politique": false,
+  "qid": "Q111367946"
  },
  "v2:amir reza tofighi": {
   "description": "entrepreneur et chef d’entreprise français",
@@ -780,6 +789,7 @@
   "qid": "Q2927000"
  },
  "v2:californie vous": null,
+ "v2:canon francais": null,
  "v2:carole zerbib": null,
  "v2:catherine macgregor": {
   "description": "cheffe d'entreprise française",
@@ -907,6 +917,14 @@
   "politique": false,
   "qid": "Q3014605"
  },
+ "v2:danielle simonnet": {
+  "description": "femme politique française",
+  "fonction_publique": true,
+  "nom": "Danielle Simonnet",
+  "photo_fichier": "Danielle-Simmonet-20130927.jpg",
+  "politique": true,
+  "qid": "Q20857507"
+ },
  "v2:david amiel": {
   "description": "haut fonctionnaire et homme politique français",
   "fonction_publique": true,
@@ -949,6 +967,7 @@
   "politique": false,
   "qid": "Q3018808"
  },
+ "v2:de sarkozy": null,
  "v2:delphine horvilleur": {
   "description": "femme rabbin, directrice de la rédaction du journal Tenou'a, essayiste française",
   "fonction_publique": true,
@@ -1026,6 +1045,14 @@
   "photo_fichier": "Edwige Diaz au camp du Courneau (cropped 2).jpg",
   "politique": true,
   "qid": "Q63349008"
+ },
+ "v2:elie cohen": {
+  "description": "économiste français",
+  "fonction_publique": true,
+  "nom": "Élie Cohen",
+  "photo_fichier": "Elie Cohen.jpg",
+  "politique": false,
+  "qid": "Q3587728"
  },
  "v2:elisabeth badinter": {
   "description": "philosophe et féministe française",
@@ -1250,6 +1277,14 @@
   "politique": true,
   "qid": "Q3082186"
  },
+ "v2:franck riester": {
+  "description": "homme politique français",
+  "fonction_publique": true,
+  "nom": "Franck Riester",
+  "photo_fichier": "Franck Riester 2019 (cropped).jpg",
+  "politique": true,
+  "qid": "Q64463"
+ },
  "v2:francois bayrou": {
   "description": "homme d'État français",
   "fonction_publique": true,
@@ -1387,6 +1422,7 @@
   "politique": true,
   "qid": "Q3090149"
  },
+ "v2:frederic vidal": null,
  "v2:frederique puissat": {
   "description": "femme politique française",
   "fonction_publique": true,
@@ -1894,6 +1930,7 @@
   "qid": "Q98251165"
  },
  "v2:l affaire bardella": null,
+ "v2:l economiste david spector": null,
  "v2:l economiste gabriel zucman": null,
  "v2:l ecrivain bernard henri levy": null,
  "v2:l historien david colon": null,
@@ -2038,6 +2075,7 @@
   "politique": true,
   "qid": "Q122803134"
  },
+ "v2:lea bouton": null,
  "v2:leila slimani": {
   "description": "journaliste et écrivaine franco-marocaine",
   "fonction_publique": false,
@@ -2089,6 +2127,14 @@
   "photo_fichier": null,
   "politique": true,
   "qid": "Q141674015"
+ },
+ "v2:louise tourret": {
+  "description": "journaliste française",
+  "fonction_publique": false,
+  "nom": "Louise Tourret",
+  "photo_fichier": "Louise Tourret 2019.png",
+  "politique": false,
+  "qid": "Q17268439"
  },
  "v2:lucie rico": {
   "description": "romancière, scénariste et réalisatrice française",
@@ -2356,6 +2402,14 @@
   "politique": false,
   "qid": "Q941949"
  },
+ "v2:nathalie goulet": {
+  "description": "femme politique française",
+  "fonction_publique": true,
+  "nom": "Nathalie Goulet",
+  "photo_fichier": "Nathalie Goulet French Senator.jpg",
+  "politique": true,
+  "qid": "Q3336598"
+ },
  "v2:nathalie loiseau": {
   "description": "haute fonctionnaire et femme politique française",
   "fonction_publique": true,
@@ -2513,6 +2567,14 @@
   "photo_fichier": "Patrick Bruel Cabourg 2012.jpg",
   "politique": false,
   "qid": "Q171530"
+ },
+ "v2:patrick kanner": {
+  "description": "homme politique français",
+  "fonction_publique": true,
+  "nom": "Patrick Kanner",
+  "photo_fichier": "Patrick Kanner par Claude Truong-Ngoc septembre 2014.jpg",
+  "politique": true,
+  "qid": "Q3369559"
  },
  "v2:patrick martin": {
   "description": "dirigeant d'entreprise français",
@@ -2909,6 +2971,14 @@
   "politique": true,
   "qid": "Q30239185"
  },
+ "v2:sylvain tesson": {
+  "description": "écrivain et voyageur français",
+  "fonction_publique": true,
+  "nom": "Sylvain Tesson",
+  "photo_fichier": "Sylvain Tesson - Comédie du Livre 2011 - Montpellier - P1160238.jpg",
+  "politique": false,
+  "qid": "Q2266390"
+ },
  "v2:sylvie goulard": {
   "description": "femme politique française",
   "fonction_publique": true,
@@ -2951,6 +3021,14 @@
   "photo_fichier": "Thierry Cotillard en 2023.jpg",
   "politique": false,
   "qid": "Q33214279"
+ },
+ "v2:thierry cozic": {
+  "description": "homme politique français",
+  "fonction_publique": true,
+  "nom": "Thierry Cozic",
+  "photo_fichier": "Thierry Cozic (août 2020).jpg",
+  "politique": true,
+  "qid": "Q65575530"
  },
  "v2:thierry lentz": {
   "description": "historien français",

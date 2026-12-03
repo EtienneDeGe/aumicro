@@ -1,0 +1,93 @@
+[
+  {
+    "heure": "07:30",
+    "emission": "ps-bonjour",
+    "personne": "nathalie-goulet",
+    "fonction": "Sénatrice (UC) de l’Orne et vice-présidente de la commission des finances",
+    "ecouter": "https://shows.acast.com/bonjour-chez-vous/episodes/6b1003f8b0dda5c66c531ea9",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:30",
+    "emission": "ps-bonjour",
+    "personne": "patrick-kanner",
+    "fonction": "Président du groupe socialiste au Sénat et sénateur (Socialistes) du Nord",
+    "ecouter": "https://shows.acast.com/bonjour-chez-vous/episodes/6b1004ab1e6f6576fb3e0173",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:30",
+    "emission": "ps-bonjour",
+    "personne": "marc-fesneau",
+    "fonction": "Président du groupe les Démocrates à l’Assemblée nationale et premier vice-président du MoDem",
+    "ecouter": "https://shows.acast.com/bonjour-chez-vous/episodes/6afb8d78a7a01041bb3efd66",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:50",
+    "emission": "inter-7h50",
+    "personne": "amine-kessaci",
+    "fonction": "Adjoint au maire de Marseille",
+    "ecouter": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-7h50/l-invite-de-7h50-du-mercredi-02-decembre-2026-9011715",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:13",
+    "emission": "e1-grande-interview",
+    "personne": "bruno-retailleau",
+    "fonction": "Candidat Les Républicains à la présidentielle , président des LR",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/08f1ae5d-5696-4943-a325-066e37c41f13.mp3?_=1796196390&ps=7dd2a532-d19a-46bb-9ac7-a5eefff10b62",
+    "voir": "https://www.youtube.com/watch?v=g1G-QIAQ-K8",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "fi-830",
+    "personne": "marine-tondelier",
+    "fonction": "Secrétaire nationale des Écologistes",
+    "ecouter": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/ralliement-a-melenchon-europe-ukraine-antisemitisme-conge-climatique-le-8h30-franceinfo-de-marine-tondelier_8287391.html",
+    "voir": "https://www.youtube.com/watch?v=V8bj9qXlQEY",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "rmc-face-a-face",
+    "personne": "thierry-breton",
+    "fonction": "Ancien commissaire européen, ancien ministre de l’Économie",
+    "ecouter": "https://altice.simplecastaudio.com/758a36a0-c188-43d5-a887-6d2a055fd5fe/episodes/95eea4bd-cf7a-4ee9-a385-ec55d08c3281/audio/128/default.mp3?aid=rss_feed&awCollectionId=758a36a0-c188-43d5-a887-6d2a055fd5fe&awEpisodeId=95eea4bd-cf7a-4ee9-a385-ec55d08c3281&category=News%2CSociety+%26+Culture&episode_published_at=2026-12-02T07%3A57%3A01&episode_title=Face+%C3%A0+Face+%3A+Thierry+Breton+-+02%2F12&feed=0H53ly_3&network=&podcast_title=Face+%C3%A0+Face+",
+    "voir": "https://www.youtube.com/watch?v=0LXvNPtDScs",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "sud-invite-politique",
+    "personne": "danielle-simonnet",
+    "fonction": "Députée écologiste et sociale de Paris et co-fondatrice de l'Après",
+    "ecouter": "https://www.sudradio.fr/emission/le-petit-dejeuner-politique-sudradio-788",
+    "voir": "https://www.youtube.com/watch?v=Ui73MWTOEq4",
+    "statut": "confirme",
+    "animateur": "Jacques Cardoze"
+  },
+  {
+    "heure": "20:00",
+    "emission": "bfm-100-mabrouk",
+    "personne": "bruno-retailleau",
+    "fonction": "Candidat Les Républicains à la présidentielle , président des LR",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/a7217713-b391-4755-803a-10aaf878143c/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=a7217713-b391-4755-803a-10aaf878143c&category=News&episode_published_at=2026-12-02T19%3A02%3A32&episode_title=Bruno+Retailleau+invit%C3%A9+de+Sonia+Mabrouk+%E2%80%93+02%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "20:25",
+    "emission": "bfm-100-mabrouk",
+    "personne": "marine-le-pen",
+    "fonction": "Candidate RN à la présidentielle présidente du groupe RN à l'Assemblée nationale",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/e7d40769-98d4-4eee-80ec-f9fb6ef8395e/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=e7d40769-98d4-4eee-80ec-f9fb6ef8395e&category=News&episode_published_at=2026-12-02T19%3A25%3A21&episode_title=Macron+2032+%3F+Le+Pen+d%C3%A9nonce+une+%22dr%C3%B4le+d%27arrogance%22+%E2%80%93+02%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
+  }
+]
