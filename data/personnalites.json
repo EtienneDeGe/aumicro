@@ -29,6 +29,12 @@
     "credit_photo": "Mairie de Trappes, CC BY 4.0, Wikimedia Commons",
     "wikidata": "Q96668522"
   },
+  "amine-kessaci": {
+    "nom": "Amine Kessaci",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Amine_Kessaci_2024-rev1.jpg?width=240",
+    "credit_photo": "FavierMathieu, CC BY 4.0, Wikimedia Commons",
+    "wikidata": "Q111367946"
+  },
   "anais-ella": {
     "nom": "Anaïs Ella",
     "photo": null,
@@ -227,6 +233,12 @@
     "credit_photo": "Io, CC BY-SA 4.0, Wikimedia Commons",
     "wikidata": "Q2980738"
   },
+  "danielle-simonnet": {
+    "nom": "Danielle Simonnet",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Danielle-Simmonet-20130927.jpg?width=240",
+    "credit_photo": "Original: Thomas DIPPE Derivative work: Keymap9, CC BY-SA 4.0, Wikimedia Commons",
+    "wikidata": "Q20857507"
+  },
   "david-amiel": {
     "nom": "David Amiel",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/David-amiel.jpg?width=240",
@@ -365,6 +377,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Franck_leroy_1508946.jpg?width=240",
     "credit_photo": "Gérald Garitan, CC BY-SA 4.0, Wikimedia Commons",
     "wikidata": "Q3082186"
+  },
+  "franck-riester": {
+    "nom": "Franck Riester",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Franck_Riester_2019_%28cropped%29.jpg?width=240",
+    "credit_photo": "ActuaLitté, CC BY-SA 2.0, Wikimedia Commons",
+    "wikidata": "Q64463"
   },
   "francois-bayrou": {
     "nom": "François Bayrou",
@@ -842,6 +860,12 @@
     "wikidata": "Q941949",
     "fonction_defaut": "Journaliste et essayiste"
   },
+  "nathalie-goulet": {
+    "nom": "Nathalie Goulet",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nathalie_Goulet_French_Senator.jpg?width=240",
+    "credit_photo": "Nathalie Goulet, CC BY 2.0, Wikimedia Commons",
+    "wikidata": "Q3336598"
+  },
   "nathalie-loiseau": {
     "nom": "Nathalie Loiseau",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nathalie_Loiseau_sur_un_march%C3%A9_durant_la_campagne_des_europ%C3%A9ennes_%28cropped%29.jpg?width=240",
@@ -895,6 +919,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Pascal_Coste_L%C3%A9gislatives_Brive_2012.jpg?width=240",
     "credit_photo": "Beynat 2012, CC BY-SA 3.0, Wikimedia Commons",
     "wikidata": "Q19952226"
+  },
+  "patrick-kanner": {
+    "nom": "Patrick Kanner",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrick_Kanner_par_Claude_Truong-Ngoc_septembre_2014.jpg?width=240",
+    "credit_photo": "Photo Claude TRUONG-NGOC, CC BY-SA 3.0, Wikimedia Commons",
+    "wikidata": "Q3369559"
   },
   "patrick-martin": {
     "nom": "Patrick Martin",
@@ -1112,6 +1142,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Hearing_of_Commissioner-designate_Thierry_Breton_%2849068069128%29_%28cropped%29.jpg?width=240",
     "credit_photo": "European Parliament from EU, CC BY 2.0, Wikimedia Commons",
     "wikidata": "Q2142823"
+  },
+  "thierry-cozic": {
+    "nom": "Thierry Cozic",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Thierry_Cozic_%28ao%C3%BBt_2020%29.jpg?width=240",
+    "credit_photo": "S2026, CC BY-SA 4.0, Wikimedia Commons",
+    "wikidata": "Q65575530"
   },
   "thomas-menage": {
     "nom": "Thomas Ménagé",
