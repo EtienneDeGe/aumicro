@@ -1,0 +1,49 @@
+[
+  {
+    "heure": "07:50",
+    "emission": "inter-7h50",
+    "personne": "arie-alimi",
+    "fonction": "Avocat d'une des victimes et membre de la LDH",
+    "ecouter": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-7h50/l-invite-de-7h50-du-we-du-vendredi-04-decembre-2026-4087817",
+    "voir": "https://www.youtube.com/watch?v=t9t7B01xCwA",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:13",
+    "emission": "e1-grande-interview",
+    "personne": "charles-rodwell",
+    "fonction": "Député Ensemble",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/c66d6a32-96c7-4665-8eaa-e22e21285a9e.mp3?_=1796373433&ps=7dd2a532-d19a-46bb-9ac7-a5eefff10b62",
+    "voir": "https://www.youtube.com/watch?v=-YBrm-IkwqM",
+    "statut": "confirme",
+    "animateur": "Romain Desarbres"
+  },
+  {
+    "heure": "08:30",
+    "emission": "fi-830",
+    "personne": "ali-rabeh",
+    "fonction": "Maire Génération",
+    "ecouter": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/hommage-aux-victimes-de-l-attentat-raciste-dans-les-yvelines-polemique-sur-la-presence-du-rn-le-8h30-franceinfo-d-ali-rabeh_8290985.html",
+    "voir": "https://www.youtube.com/watch?v=P2eGra-tYNs",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "rmc-face-a-face",
+    "personne": "jean-noel-barrot",
+    "fonction": "Ministre de l’Europe et des Affaires étrangères",
+    "ecouter": "https://altice.simplecastaudio.com/758a36a0-c188-43d5-a887-6d2a055fd5fe/episodes/2581477a-3c50-4580-965c-84477af95047/audio/128/default.mp3?aid=rss_feed&awCollectionId=758a36a0-c188-43d5-a887-6d2a055fd5fe&awEpisodeId=2581477a-3c50-4580-965c-84477af95047&category=News%2CSociety+%26+Culture&episode_published_at=2026-12-04T07%3A59%3A09&episode_title=Face+%C3%A0+Face+%3A+Jean-No%C3%ABl+Barrot+-+04%2F12&feed=0H53ly_3&network=&podcast_title=Face+%C3%A0+Face+",
+    "voir": "https://www.youtube.com/watch?v=2tgvmrTEv_g",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "sud-invite-politique",
+    "personne": "lamia-el-aaraje",
+    "fonction": "Première adjointe au maire de Paris et porte-parole de Raphaël Glucksmann",
+    "ecouter": "https://www.sudradio.fr/emission/le-petit-dejeuner-politique-sudradio-790",
+    "voir": "https://www.youtube.com/watch?v=nX8jFIDGenE",
+    "statut": "confirme",
+    "animateur": "Jacques Cardoze"
+  }
+]

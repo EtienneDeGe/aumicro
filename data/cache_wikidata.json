@@ -355,6 +355,14 @@
   "politique": true,
   "qid": "Q122804535"
  },
+ "v2:adele exarchopoulos": {
+  "description": "actrice française",
+  "fonction_publique": false,
+  "nom": "Adèle Exarchopoulos",
+  "photo_fichier": "Adèle Exarchopoulos at the 2026 Cannes Film Festival 06 (cropped).jpg",
+  "politique": false,
+  "qid": "Q2825427"
+ },
  "v2:adele van reeth": {
   "description": "philosophe, productrice de radio et chroniqueuse française",
   "fonction_publique": true,
@@ -596,6 +604,14 @@
   "qid": "Q33106326"
  },
  "v2:apolline guillot": null,
+ "v2:arie alimi": {
+  "description": "avocat français",
+  "fonction_publique": false,
+  "nom": "Arié Alimi",
+  "photo_fichier": "20210821 alimi arie 6770b.jpg",
+  "politique": false,
+  "qid": "Q81617727"
+ },
  "v2:armel le cleac h": {
   "description": "skipper français",
   "fonction_publique": false,
@@ -753,6 +769,14 @@
   "politique": true,
   "qid": "Q127275063"
  },
+ "v2:bertrand martinot": {
+  "description": "économiste français",
+  "fonction_publique": false,
+  "nom": "Bertrand Martinot",
+  "photo_fichier": null,
+  "politique": false,
+  "qid": "Q33112650"
+ },
  "v2:bourdin media": null,
  "v2:british academy": null,
  "v2:bruno belin": {
@@ -790,6 +814,14 @@
  },
  "v2:californie vous": null,
  "v2:canon francais": null,
+ "v2:carole delga": {
+  "description": "femme politique française",
+  "fonction_publique": true,
+  "nom": "Carole Delga",
+  "photo_fichier": "Carole Delga.jpg",
+  "politique": true,
+  "qid": "Q2939880"
+ },
  "v2:carole zerbib": null,
  "v2:catherine macgregor": {
   "description": "cheffe d'entreprise française",
@@ -855,6 +887,14 @@
   "photo_fichier": "Christophe BÉCHU.jpg",
   "politique": true,
   "qid": "Q544725"
+ },
+ "v2:christophe honore": {
+  "description": "écrivain, réalisateur, scénariste, dramaturge et metteur en scène français",
+  "fonction_publique": false,
+  "nom": "Christophe Honoré",
+  "photo_fichier": "Christophe Honoré.jpg",
+  "politique": false,
+  "qid": "Q551772"
  },
  "v2:christophe leribault": {
   "description": "historien d'art français et directeur de musée",
@@ -1458,6 +1498,7 @@
  },
  "v2:gavin newsom": null,
  "v2:gavin newsom homme": null,
+ "v2:general baratz": null,
  "v2:geoffroy roux de bezieux": {
   "description": "dirigeant d'entreprise français",
   "fonction_publique": true,
@@ -1585,6 +1626,7 @@
  "v2:hausse du smic": null,
  "v2:hayat el kaaouachi": null,
  "v2:helene denechere": null,
+ "v2:helene villemin": null,
  "v2:henri guaino": {
   "description": "homme politique français",
   "fonction_publique": true,
@@ -2143,6 +2185,14 @@
   "photo_fichier": "Lucie rico 1511852 livre à Metz.jpg",
   "politique": false,
   "qid": "Q113048341"
+ },
+ "v2:magali gasto oustric": {
+  "description": "femme politique française",
+  "fonction_publique": true,
+  "nom": "Magali Gasto-Oustric",
+  "photo_fichier": null,
+  "politique": true,
+  "qid": "Q141581106"
  },
  "v2:mage du kremlin": null,
  "v2:maitre romain ruiz": null,
@@ -2717,6 +2767,7 @@
  },
  "v2:point vous": null,
  "v2:poste de commandement jupiter": null,
+ "v2:pozo vous": null,
  "v2:president de la republique": null,
  "v2:president des etats unis": null,
  "v2:primaire ps": null,
@@ -3149,6 +3200,15 @@
   "politique": true,
   "qid": "Q62078135"
  },
+ "v2:vincent lacoste": {
+  "description": null,
+  "fonction_publique": true,
+  "nom": "Vincent Lacoste",
+  "photo_fichier": null,
+  "politique": true,
+  "qid": "Q65587099"
+ },
+ "v2:vincent lacoste comedien vous": null,
  "v2:vincent lindon": {
   "description": "acteur, réalisateur et scénariste français",
   "fonction_publique": true,
