@@ -1,0 +1,94 @@
+[
+  {
+    "heure": "07:30",
+    "emission": "ps-bonjour",
+    "personne": "magali-gasto-oustric",
+    "fonction": "Sénatrice (RDSE) de la Haute-Garonne",
+    "ecouter": "https://shows.acast.com/bonjour-chez-vous/episodes/6b115200e5f9f3a276fee82a",
+    "voir": null,
+    "statut": "confirme",
+    "animateur": "Steve Jourdin"
+  },
+  {
+    "heure": "07:30",
+    "emission": "ps-bonjour",
+    "personne": "carole-delga",
+    "fonction": "Présidente de Régions de France et présidente (PS) de la région Occitanie",
+    "ecouter": "https://shows.acast.com/bonjour-chez-vous/episodes/6b115543b86ddb184ef19a53",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:40",
+    "emission": "rtl-invite-7h40",
+    "personne": "vincent-jeanbrun",
+    "fonction": "Ministre du Logement",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/08665867-3bc4-4938-a346-9e758ff4b214.mp3?_=1796281381",
+    "voir": "https://www.youtube.com/watch?v=K_cATOkHv9Y",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:13",
+    "emission": "e1-grande-interview",
+    "personne": "robert-menard",
+    "fonction": "Maire divers droite de Béziers",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/5281a402-b7e4-4489-9f3e-ad0db6d25134.mp3?_=1796282197&ps=7dd2a532-d19a-46bb-9ac7-a5eefff10b62",
+    "voir": "https://www.youtube.com/watch?v=MOYiEfuIV3w",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:20",
+    "emission": "inter-8h20",
+    "personne": "francois-sureau",
+    "fonction": "Haut fonctionnaire",
+    "ecouter": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/l-invite-de-8h20-le-grand-entretien-du-jeudi-03-decembre-2026-1306441",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:25",
+    "emission": "lci-interview",
+    "personne": "laure-lavalette",
+    "fonction": "Députée RN du Var et porte-parole de la campagne de Marine Le Pen",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/7362b78a-6959-4035-9152-dd536fe714d3.mp3?_=1796299058",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "fi-830",
+    "personne": "mathieu-lefevre",
+    "fonction": "Porte-parole du gouvernement par intérim, ministre délégué chargé de la transition écologique",
+    "ecouter": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-droit-de-vote-a-16-ans-presidentielle-le-8h30-franceinfo-de-mathieu-lefevre_8289188.html",
+    "voir": "https://www.youtube.com/watch?v=7S9w1s2hLTY",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "rmc-face-a-face",
+    "personne": "karim-bouamrane",
+    "fonction": "Maire PS de Saint-Ouen, candidat à l'élection présidentielle",
+    "ecouter": "https://altice.simplecastaudio.com/758a36a0-c188-43d5-a887-6d2a055fd5fe/episodes/6a67275b-62a7-4334-bda3-c42a971523dc/audio/128/default.mp3?aid=rss_feed&awCollectionId=758a36a0-c188-43d5-a887-6d2a055fd5fe&awEpisodeId=6a67275b-62a7-4334-bda3-c42a971523dc&category=News%2CSociety+%26+Culture&episode_published_at=2026-12-03T08%3A00%3A37&episode_title=Face+%C3%A0+Face+%3A+Karim+Bouamrane+-+03%2F12&feed=0H53ly_3&network=&podcast_title=Face+%C3%A0+Face+",
+    "voir": "https://www.youtube.com/watch?v=IO3mnlXOqr8",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "sud-invite-politique",
+    "personne": "sebastien-chenu",
+    "fonction": "Député du Nord, président du groupe RN à l'Assemblée Nationale et Vice-président de l'Assemblée Nationale",
+    "ecouter": "https://www.sudradio.fr/emission/le-petit-dejeuner-politique-sudradio-789",
+    "voir": "https://www.youtube.com/watch?v=fAAqNLYW0cQ",
+    "statut": "confirme",
+    "animateur": "Jacques Cardoze"
+  },
+  {
+    "heure": "18:45",
+    "emission": "rtl-invite-soir",
+    "personne": "sebastien-lecornu",
+    "fonction": "Doit réunir notamment les présidents des partis politiques représentés au Parlement",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/7fb27593-ea17-4609-9975-2dd1aac22e0f.mp3?_=1796320381",
+    "voir": null,
+    "statut": "confirme"
+  }
+]

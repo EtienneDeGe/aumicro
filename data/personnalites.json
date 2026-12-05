@@ -77,6 +77,12 @@
     "credit_photo": "Tomkiou, CC0, Wikimedia Commons",
     "wikidata": "Q62976462"
   },
+  "arie-alimi": {
+    "nom": "Arié Alimi",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/20210821_alimi_arie_6770b.jpg?width=240",
+    "credit_photo": "Greenbox, CC BY-SA 4.0, Wikimedia Commons",
+    "wikidata": "Q81617727"
+  },
   "arnaud-rousseau": {
     "nom": "Arnaud Rousseau",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnaud_Rousseau_2025.jpg?width=240",
@@ -178,6 +184,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_%28cropped%29.jpg?width=240",
     "credit_photo": "Anthonymontardyfr, CC BY 4.0, Wikimedia Commons",
     "wikidata": "Q2926942"
+  },
+  "carole-delga": {
+    "nom": "Carole Delga",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Carole_Delga.jpg?width=240",
+    "credit_photo": "Clément Bucco-Lechat, CC BY-SA 3.0, Wikimedia Commons",
+    "wikidata": "Q2939880"
   },
   "carole-zerbib": {
     "nom": "Carole Zerbib",
@@ -407,6 +419,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois_Ruffin_%28cropped%29.jpg?width=240",
     "credit_photo": "Thinkerview, CC BY-SA 4.0, Wikimedia Commons",
     "wikidata": "Q3085763"
+  },
+  "francois-sureau": {
+    "nom": "François Sureau",
+    "photo": null,
+    "credit_photo": null,
+    "wikidata": "Q3085868"
   },
   "francois-villeroy-de-galhau": {
     "nom": "François Villeroy de Galhau",
@@ -738,6 +756,12 @@
     "photo": null,
     "credit_photo": null,
     "wikidata": null
+  },
+  "magali-gasto-oustric": {
+    "nom": "Magali Gasto-Oustric",
+    "photo": null,
+    "credit_photo": null,
+    "wikidata": "Q141581106"
   },
   "manon-aubry": {
     "nom": "Manon Aubry",
