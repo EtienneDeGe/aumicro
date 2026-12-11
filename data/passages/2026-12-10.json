@@ -1,0 +1,75 @@
+[
+  {
+    "heure": "07:30",
+    "emission": "ps-bonjour",
+    "personne": "nathalie-goulet",
+    "fonction": "Sénatrice (Union Centriste et Indépendants) de l'Orne et vice-présidente de la commission des finances",
+    "ecouter": "https://shows.acast.com/bonjour-chez-vous/episodes/6b1a80f5f97b6287dce74370",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:30",
+    "emission": "ps-bonjour",
+    "personne": "eric-coquerel",
+    "fonction": "Président de la commission des Finances de l'Assemblée nationale et député (LFI) de la Seine-Saint-Denis",
+    "ecouter": "https://shows.acast.com/bonjour-chez-vous/episodes/6b1a8ba147dc0591755fd3d8",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:40",
+    "emission": "rtl-invite-7h40",
+    "personne": "robert-menard",
+    "fonction": "Maire (DVD) de Béziers",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/1fc61449-de1a-46e0-a62a-d7871abee47a.mp3?_=1796886181",
+    "voir": "https://www.youtube.com/watch?v=y4nZ_flJ_c0",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:20",
+    "emission": "inter-8h20",
+    "personne": "edwige-diaz",
+    "fonction": "Présidente du groupe Rassemblement national au Sénat",
+    "ecouter": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/l-invite-de-8h20-le-grand-entretien-du-jeudi-10-decembre-2026-9835960",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:25",
+    "emission": "lci-interview",
+    "personne": "karim-bouamrane",
+    "fonction": "Candidat à l'élection présidentielle et maire PS de Saint-Ouen",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/3187b42e-4f1b-4f1c-a196-44e349895f16.mp3?_=1796904097",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "fi-830",
+    "personne": "jean-yves-le-drian",
+    "fonction": "Ancien ministre de la Défense et des Affaires étrangères",
+    "ecouter": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/netanyahou-detrone-l-extreme-droite-a-la-tete-d-un-land-allemand-aide-a-l-ukraine-le-8h30-franceinfo-de-jean-yves-le-drian_8300526.html",
+    "voir": "https://www.youtube.com/watch?v=sTzdn8BkX3k",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "sud-invite-politique",
+    "personne": "charles-alloncle",
+    "fonction": "Député UDR de l'Hérault et porte-parole de Marine Le Pen",
+    "ecouter": "https://www.sudradio.fr/emission/le-petit-dejeuner-politique-sudradio-794",
+    "voir": "https://www.youtube.com/watch?v=sRdhaSwf57U",
+    "statut": "confirme",
+    "animateur": "Jacques Cardoze"
+  },
+  {
+    "heure": "22:30",
+    "emission": "bfm-100-mabrouk",
+    "personne": "marine-le-pen",
+    "fonction": "Candidate RN à la présidentielle présidente du groupe RN à l'Assemblée nationale",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/6d57a8d8-cce8-45d1-9b59-8b829aeda2b1/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=6d57a8d8-cce8-45d1-9b59-8b829aeda2b1&category=News&episode_published_at=2026-12-10T21%3A30%3A02&episode_title=Le+Pen+%3A+le+pourvoi+examin%C3%A9+le+4+mars+2027+%E2%80%93+10%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
+  }
+]

@@ -363,6 +363,7 @@
   "politique": false,
   "qid": "Q2825437"
  },
+ "v2:affaire deranque": null,
  "v2:affaire lyhanna": null,
  "v2:agnes pannier runacher": {
   "description": "haute fonctionnaire, dirigeante d'entreprise et femme politique française",
@@ -612,6 +613,7 @@
   "politique": false,
   "qid": "Q33103506"
  },
+ "v2:arnaud de bertier": null,
  "v2:arnaud rousseau": {
   "description": "personnalité syndicale française, chef d'entreprise",
   "fonction_publique": true,
@@ -636,6 +638,7 @@
   "politique": false,
   "qid": "Q139592055"
  },
+ "v2:assia sanaa": null,
  "v2:august debouzy": null,
  "v2:aurelie trouve": {
   "description": "femme politique et militante altermondialiste française",
@@ -753,6 +756,15 @@
   "politique": true,
   "qid": "Q127275063"
  },
+ "v2:blanche leridon": {
+  "description": "essayiste, éditrice et politiste française",
+  "fonction_publique": false,
+  "nom": "Blanche Leridon",
+  "photo_fichier": "Blanche Leridon (born 1992) in the video 'Blanche Leridon - Le château de mes soeurs'.png",
+  "politique": false,
+  "qid": "Q136703086"
+ },
+ "v2:bola negra": null,
  "v2:bourdin media": null,
  "v2:british academy": null,
  "v2:bruno belin": {
@@ -1523,7 +1535,16 @@
   "politique": true,
   "qid": "Q3106228"
  },
+ "v2:gilles kepel": {
+  "description": "politologue français",
+  "fonction_publique": false,
+  "nom": "Gilles Kepel",
+  "photo_fichier": "Gilles Kepel 1.jpg",
+  "politique": false,
+  "qid": "Q917460"
+ },
  "v2:gina hinojosa": null,
+ "v2:ginette kolinka": null,
  "v2:gisele halimi": null,
  "v2:giuliano da empoli": null,
  "v2:gregory doucet": {
@@ -1582,6 +1603,7 @@
   "politique": false,
   "qid": "Q63301813"
  },
+ "v2:haim korsia rabbin": null,
  "v2:hausse du smic": null,
  "v2:hayat el kaaouachi": null,
  "v2:helene denechere": null,
@@ -1636,6 +1658,8 @@
   "qid": "Q3147241"
  },
  "v2:james talarico": null,
+ "v2:javier ambrossi": null,
+ "v2:javier calvo": null,
  "v2:jean brossier": null,
  "v2:jean christophe grange": {
   "description": "écrivain français",
@@ -1830,6 +1854,14 @@
   "photo_fichier": "Jean Viard - Réunion publique 26-05-2017 à Sarrians 4 (cropped).jpg",
   "politique": true,
   "qid": "Q3175020"
+ },
+ "v2:jean yves le drian": {
+  "description": "homme politique français",
+  "fonction_publique": true,
+  "nom": "Jean-Yves Le Drian",
+  "photo_fichier": "Reuven Rivlin at a meeting with Jean-Yves Le Drian, March 2018 (9730) (cropped).jpg",
+  "politique": true,
+  "qid": "Q559040"
  },
  "v2:jerome clement": {
   "description": "personnalité du monde des médias et écrivain français",
@@ -3205,6 +3237,14 @@
   "photo_fichier": null,
   "politique": false,
   "qid": "Q112731154"
+ },
+ "v2:zabou breitman": {
+  "description": "actrice, metteur en scène et réalisatrice française",
+  "fonction_publique": false,
+  "nom": "Zabou Breitman",
+  "photo_fichier": "Zabou Breitman Césars 2015.jpg",
+  "politique": false,
+  "qid": "Q139052"
  },
  "v2:ziad takieddine": null,
  "v2:zohra bitan": {
