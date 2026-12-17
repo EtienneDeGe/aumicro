@@ -1,0 +1,66 @@
+[
+  {
+    "heure": "07:30",
+    "emission": "ps-bonjour",
+    "personne": "nadia-sollogoub",
+    "fonction": "Sénatrice (Union Centriste et Indépendants) de la Nièvre",
+    "ecouter": "https://shows.acast.com/bonjour-chez-vous/episodes/6b23d4ba424f59202704b6fe",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:40",
+    "emission": "rtl-invite-7h40",
+    "personne": "catherine-vautrin",
+    "fonction": "Ministre des Armées et des Anciens combattants",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/8f8f5653-ef59-461d-95db-e2d7748335ea.mp3?_=1797490981",
+    "voir": "https://www.youtube.com/watch?v=qkE9kF1nc4k",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:13",
+    "emission": "e1-grande-interview",
+    "personne": "robert-menard",
+    "fonction": "Maire Divers Droite de Béziers",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/8c8abd55-4b5a-4bc0-abac-33a0c5ddc92a.mp3?_=1797492619&ps=7dd2a532-d19a-46bb-9ac7-a5eefff10b62",
+    "voir": "https://www.youtube.com/watch?v=8oaIJ5EOLf0",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:20",
+    "emission": "inter-8h20",
+    "personne": "francois-lecointre",
+    "fonction": "Ancien chef d’état-major des armées (CEMA)",
+    "ecouter": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/l-invite-de-8h20-le-grand-entretien-du-jeudi-17-decembre-2026-1599809",
+    "voir": "https://www.youtube.com/watch?v=yq-9utU9KoQ",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "fi-830",
+    "personne": "eric-dupond-moretti",
+    "fonction": "Ancien ministre de la Justice",
+    "ecouter": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/marine-le-pen-et-la-justice-le-rn-a-l-hommage-a-ginette-kolinka-jean-luc-melenchon-et-l-antisemitisme-le-8h30-franceinfo-d-eric-dupond-moretti_8311959.html",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "rmc-face-a-face",
+    "personne": "patrick-martin",
+    "fonction": "Président du Medef",
+    "ecouter": "https://altice.simplecastaudio.com/758a36a0-c188-43d5-a887-6d2a055fd5fe/episodes/0a2a8d13-05ba-4c88-9b41-cc23f2e570a1/audio/128/default.mp3?aid=rss_feed&awCollectionId=758a36a0-c188-43d5-a887-6d2a055fd5fe&awEpisodeId=0a2a8d13-05ba-4c88-9b41-cc23f2e570a1&category=News%2CSociety+%26+Culture&episode_published_at=2026-12-17T07%3A53%3A45&episode_title=Face+%C3%A0+Face+%3A+Patrick+Martin+-+17%2F12&feed=0H53ly_3&network=&podcast_title=Face+%C3%A0+Face+",
+    "voir": "https://www.youtube.com/watch?v=GC9Xq4Q9_no",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "sud-invite-politique",
+    "personne": "mathieu-lefevre",
+    "fonction": "Porte-parole du Gouvernement et Ministre délégué chargé de la transition écologique",
+    "ecouter": "https://www.sudradio.fr/emission/le-petit-dejeuner-politique-sudradio-799",
+    "voir": "https://www.youtube.com/watch?v=hx2faHpdTsk",
+    "statut": "confirme",
+    "animateur": "Jacques Cardoze"
+  }
+]

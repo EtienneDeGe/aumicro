@@ -1,0 +1,94 @@
+[
+  {
+    "heure": "07:30",
+    "emission": "ps-bonjour",
+    "personne": "stephane-piednoir",
+    "fonction": "Sénateur (LR) de Maine-et-Loire",
+    "ecouter": "https://shows.acast.com/bonjour-chez-vous/episodes/6b2120f747aea6f3d1680468",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:30",
+    "emission": "ps-bonjour",
+    "personne": "herve-marseille",
+    "fonction": "Sénateur des Hauts-de-Seine et président du groupe Union centriste et Indépendants",
+    "ecouter": "https://shows.acast.com/bonjour-chez-vous/episodes/6b212c5863b7181936aea8b1",
+    "voir": null,
+    "statut": "confirme",
+    "animateur": "Oriane Mancini"
+  },
+  {
+    "heure": "07:40",
+    "emission": "rtl-invite-7h40",
+    "personne": "gabriel-attal",
+    "fonction": "Candidat Renaissance à l'élection présidentielle et ancien Premier ministre",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/d9963fea-ae88-4f89-97ac-1c04892a5eb8.mp3?_=1797318183",
+    "voir": "https://www.youtube.com/watch?v=ky9c0fcsBIU",
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:50",
+    "emission": "inter-7h50",
+    "personne": "clemence-guette",
+    "fonction": "Vice-présidente de l'Assemblée nationale, députée LFI du Val-de-Marne",
+    "ecouter": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-7h50/l-invite-de-7h50-du-mardi-15-decembre-2026-3277476",
+    "voir": "https://www.youtube.com/watch?v=IqC0g0dvveI",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:13",
+    "emission": "e1-grande-interview",
+    "personne": "mathieu-lefevre",
+    "fonction": "Porte-parole du Gouvernement et Ministre délégué chargé de la transition écologique",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/b7891a48-b62b-42d2-8198-17bbbedb533c.mp3?_=1797320966&ps=7dd2a532-d19a-46bb-9ac7-a5eefff10b62",
+    "voir": "https://www.youtube.com/watch?v=21nRfRYMJHY",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "fi-830",
+    "personne": "sebastien-chenu",
+    "fonction": "Président du groupe RN et vice-président de l'Assemblée nationale",
+    "ecouter": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/polemique-sur-la-presence-du-rn-a-l-hommage-a-ginette-kolinka-budget-david-lisnard-le-8h30-franceinfo-de-sebastien-chenu_8307702.html",
+    "voir": "https://www.youtube.com/watch?v=t_BlGl2213Q",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "rmc-face-a-face",
+    "personne": "marylise-leon",
+    "fonction": "Secrétaire générale de la CFDT",
+    "ecouter": "https://altice.simplecastaudio.com/758a36a0-c188-43d5-a887-6d2a055fd5fe/episodes/652f9ac6-7ae4-480e-bd2f-98ab0b91a307/audio/128/default.mp3?aid=rss_feed&awCollectionId=758a36a0-c188-43d5-a887-6d2a055fd5fe&awEpisodeId=652f9ac6-7ae4-480e-bd2f-98ab0b91a307&category=News%2CSociety+%26+Culture&episode_published_at=2026-12-15T08%3A01%3A44&episode_title=Face+%C3%A0+Face+%3A+Marylise+L%C3%A9on+-+15%2F12&feed=0H53ly_3&network=&podcast_title=Face+%C3%A0+Face+",
+    "voir": "https://www.youtube.com/watch?v=cth6Gaj7LrY",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "sud-invite-politique",
+    "personne": "julien-odoul",
+    "fonction": "Député de l'Yonne et porte-parole du RN",
+    "ecouter": "https://www.sudradio.fr/emission/le-petit-dejeuner-politique-sudradio-797",
+    "voir": "https://www.youtube.com/watch?v=oKEMfDVPoFs",
+    "statut": "confirme",
+    "animateur": "Jacques Cardoze"
+  },
+  {
+    "heure": "20:35",
+    "emission": "bfm-100-mabrouk",
+    "personne": "edouard-philippe",
+    "fonction": "Président de Horizons",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/185547f8-553a-46fc-b6f6-430bedde1f8e/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=185547f8-553a-46fc-b6f6-430bedde1f8e&category=News&episode_published_at=2026-12-15T19%3A36%3A33&episode_title=%C3%89douard+Philippe+invit%C3%A9+de+Sonia+Mabrouk+%E2%80%93+15%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "21:25",
+    "emission": "bfm-100-mabrouk",
+    "personne": "sebastien-chenu",
+    "fonction": "Président du groupe RN et vice-président de l'Assemblée nationale",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/1626ef06-961e-4d48-b932-b30a78a957a2/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=1626ef06-961e-4d48-b932-b30a78a957a2&category=News&episode_published_at=2026-12-15T20%3A25%3A21&episode_title=S%C3%A9bastien+Chenu+invit%C3%A9+de+Sonia+Mabrouk+%E2%80%93+15%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
+  }
+]
