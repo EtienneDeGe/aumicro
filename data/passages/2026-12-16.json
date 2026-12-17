@@ -1,0 +1,93 @@
+[
+  {
+    "heure": "07:30",
+    "emission": "ps-bonjour",
+    "personne": "christian-cambon",
+    "fonction": "Sénateur (LR) du Val de Marne et envoyé spécial du Président du Sénat",
+    "ecouter": "https://shows.acast.com/bonjour-chez-vous/episodes/6b22826b247fa09b062ee549",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:30",
+    "emission": "ps-bonjour",
+    "personne": "sebastien-martin",
+    "fonction": "Ministre délégué chargé de l'Industrie",
+    "ecouter": "https://shows.acast.com/bonjour-chez-vous/episodes/6b22849491450651df55e58a",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:30",
+    "emission": "ps-bonjour",
+    "personne": "eric-kerrouche",
+    "fonction": "Sénateur (PS) des Landes, Dominique Santoni, sénatrice (LR) du Vaucluse",
+    "ecouter": "https://shows.acast.com/bonjour-chez-vous/episodes/6b228815362cc5ef766e8e7c",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:40",
+    "emission": "rtl-invite-7h40",
+    "personne": "charles-alloncle",
+    "fonction": "Porte-parole de campagne de Marine Le Pen",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/c0aa8cb1-2c2d-4665-a4a0-514fe62fd59a.mp3?_=1797404581",
+    "voir": "https://www.youtube.com/watch?v=hMtwDYgD4ig",
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:50",
+    "emission": "inter-7h50",
+    "personne": "julie-martinez",
+    "fonction": "Élue d'opposition à Clichy-la-Garenne",
+    "ecouter": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-7h50/l-invite-de-7h50-du-mercredi-16-decembre-2026-3450194",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:20",
+    "emission": "inter-8h20",
+    "personne": "gerard-larcher",
+    "fonction": "Président du Sénat",
+    "ecouter": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/l-invite-de-8h20-le-grand-entretien-du-mercredi-16-decembre-2026-5906706",
+    "voir": "https://www.youtube.com/watch?v=Y_o-uw8rpYg",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:25",
+    "emission": "lci-interview",
+    "personne": "aurore-berge",
+    "fonction": "Ministre chargée de l’Égalité entre les femmes et les hommes",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/fae44653-3486-49b8-a62e-425f271abdbb.mp3?_=1797421725",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "sud-invite-politique",
+    "personne": "aymeric-caron",
+    "fonction": "Député LFI de Paris et fondateur de la Révolution Écologique",
+    "ecouter": "https://www.sudradio.fr/emission/le-petit-dejeuner-politique-sudradio-798",
+    "voir": "https://www.youtube.com/watch?v=DaLY48oY0nk",
+    "statut": "confirme",
+    "animateur": "Jacques Cardoze"
+  },
+  {
+    "heure": "21:00",
+    "emission": "e1-objectif-elysee",
+    "personne": "nicolas-dupont-aignan",
+    "fonction": "Candidat Debout la France à la présidentielle",
+    "ecouter": null,
+    "voir": "https://www.youtube.com/watch?v=y7mdfH88hAo",
+    "statut": "confirme"
+  },
+  {
+    "heure": "22:30",
+    "emission": "bfm-100-mabrouk",
+    "personne": "marine-le-pen",
+    "fonction": "Candidate RN à la présidentielle présidente du groupe RN à l'Assemblée nationale",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/432d6f49-25b2-45bb-bd27-007db36ac91e/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=432d6f49-25b2-45bb-bd27-007db36ac91e&category=News&episode_published_at=2026-12-16T21%3A31%3A54&episode_title=Port+du+voile+%3A+Marine+Le+Pen+veut+%22un+r%C3%A9f%C3%A9rendum%22+%E2%80%93+16%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
+  }
+]

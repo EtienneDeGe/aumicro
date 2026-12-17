@@ -107,6 +107,12 @@
     "credit_photo": "HUGUES DE BEAUCHESNE, CC BY-SA 4.0, Wikimedia Commons",
     "wikidata": "Q29570183"
   },
+  "aymeric-caron": {
+    "nom": "Aymeric Caron",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Paris_-_Salon_du_livre_2013_-_Aymeric_Caron_001.jpg?width=240",
+    "credit_photo": "Pierre-Yves Beaudouin, CC BY-SA 3.0, Wikimedia Commons",
+    "wikidata": "Q2874956"
+  },
   "bally-bagayoko": {
     "nom": "Bally Bagayoko",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bally_Bagayoko_at_the_F%C3%AAte_de_l%27Humanit%C3%A9_2026_%28cropped%29.jpg?width=240",
@@ -208,6 +214,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/20260217-P1380221_Rodwell_Charles_Wikipedia.jpg?width=240",
     "credit_photo": "TrisHR, CC BY-SA 4.0, Wikimedia Commons",
     "wikidata": "Q112518535"
+  },
+  "christian-cambon": {
+    "nom": "Christian Cambon",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Christian_Cambon-IMG_4075.jpg?width=240",
+    "credit_photo": "Rama, CC BY-SA 2.0 fr, Wikimedia Commons",
+    "wikidata": "Q2965111"
   },
   "christophe-bechu": {
     "nom": "Christophe Béchu",
@@ -342,6 +354,18 @@
     "credit_photo": "Helionature, CC BY-SA 3.0, Wikimedia Commons",
     "wikidata": "Q3591062"
   },
+  "eric-dupond-moretti": {
+    "nom": "Éric Dupond-Moretti",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89ric_Dupond-Moretti%2C_2018_%28cropped%29.jpg?width=240",
+    "credit_photo": "librariemollat, CC BY 3.0, Wikimedia Commons",
+    "wikidata": "Q3591105"
+  },
+  "eric-kerrouche": {
+    "nom": "Éric Kerrouche",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Eric_Kerrouche_en_2019.jpg?width=240",
+    "credit_photo": "Madline14, CC BY-SA 4.0, Wikimedia Commons",
+    "wikidata": "Q40895328"
+  },
   "eric-trappier": {
     "nom": "Éric Trappier",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Eric_Trappier.jpg?width=240",
@@ -401,6 +425,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois_Hollande_-_2017_%2827869823159%29_%28cropped_2%29.jpg?width=240",
     "credit_photo": "Web Summit, CC BY 2.0, Wikimedia Commons",
     "wikidata": "Q157"
+  },
+  "francois-lecointre": {
+    "nom": "François Lecointre",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Fran%C3%A7ois_Lecointre_%2827116106159%29_%28cropped%29.jpg?width=240",
+    "credit_photo": "Jérémy Barande, CC BY-SA 2.0, Wikimedia Commons",
+    "wikidata": "Q33115691"
   },
   "francois-ruffin": {
     "nom": "François Ruffin",
@@ -637,6 +667,12 @@
     "credit_photo": "Raphael ATTAL @BootEXE, CC BY-SA 4.0, Wikimedia Commons",
     "wikidata": "Q40655898"
   },
+  "julie-martinez": {
+    "nom": "Julie Martinez",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Julie_Martinez_-_pro.jpg?width=240",
+    "credit_photo": "PascalBarbe1, CC BY-SA 4.0, Wikimedia Commons",
+    "wikidata": "Q130336036"
+  },
   "julien-odoul": {
     "nom": "Julien Odoul",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Julien_Odoul_-_Besan%C3%A7on_25-04-2019_-_Toufik-de-Planoise.jpg?width=240",
@@ -852,6 +888,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Monique_Lubin_%C3%A0_la_tribune_du_S%C3%A9nat.jpg?width=240",
     "credit_photo": "Jennifer Lempert, CC BY-SA 4.0, Wikimedia Commons",
     "wikidata": "Q28977139"
+  },
+  "nadia-sollogoub": {
+    "nom": "Nadia Sollogoub",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/10.06.2025_Nadia_Sollogoub_-_54579568859.jpg?width=240",
+    "credit_photo": "Parlamentul Republicii Moldova | Pagina oficială, CC0, Wikimedia Commons",
+    "wikidata": "Q41374046"
   },
   "natacha-polony": {
     "nom": "Natacha Polony",
@@ -1081,6 +1123,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%A9bastien_Lecornu_2024_%282x3_crop%29.jpg?width=240",
     "credit_photo": "U.S. Secretary of Defense, Public domain, Wikimedia Commons",
     "wikidata": "Q20089181"
+  },
+  "sebastien-martin": {
+    "nom": "Sébastien Martin",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Visit_of_S%C3%A9bastien_Martin%2C_French_Minister_Delegate_for_Industry%2C_to_the_European_Commission_-_2025_%28cropped%29.jpg?width=240",
+    "credit_photo": "Bogdan Hoyaux / European Union, 2025 / EC - Audiovisual Service, CC BY 4.0, Wikimedia Commons",
+    "wikidata": "Q63766436"
   },
   "segolene-royal": {
     "nom": "Ségolène Royal",

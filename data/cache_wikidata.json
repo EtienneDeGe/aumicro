@@ -235,6 +235,7 @@
  "pos:Q16009380": "procureur de la République",
  "pos:Q16059954": "ministre de l'Éducation nationale",
  "pos:Q16532929": "administrateur ou administratrice",
+ "pos:Q17457216": "grand chancelier de la Légion d'honneur",
  "pos:Q17618208": "secrétaire général de la présidence de la République",
  "pos:Q18121578": "directeur ou directrice de recherche",
  "pos:Q18705668": "membre de l'Académie française",
@@ -258,6 +259,8 @@
  "pos:Q266569": "animateur ou animatrice",
  "pos:Q28004591": "professeur des universités ou professeure des universités",
  "pos:Q2868277": "associé",
+ "pos:Q2962002": "chef d'état-major des armées",
+ "pos:Q2962046": "chef du cabinet militaire du Premier ministre",
  "pos:Q2992731": "Confédération des petites et moyennes entreprises",
  "pos:Q2994439": "conservateur de bibliothèque",
  "pos:Q30020981": "directeur de cabinet du Premier ministre",
@@ -270,6 +273,7 @@
  "pos:Q3477314": "secrétaire général du ministère des Affaires étrangères",
  "pos:Q42178": "vice-président",
  "pos:Q428322": "président-directeur général ou présidente-directrice générale",
+ "pos:Q47545033": "grand-rabbin de France",
  "pos:Q484876": "directeur général ou directrice générale",
  "pos:Q5280566": "directeur de la communication",
  "pos:Q535645": "sherpa",
@@ -363,6 +367,7 @@
   "politique": false,
   "qid": "Q2825437"
  },
+ "v2:affaire deranque": null,
  "v2:affaire lyhanna": null,
  "v2:agnes pannier runacher": {
   "description": "haute fonctionnaire, dirigeante d'entreprise et femme politique française",
@@ -661,6 +666,14 @@
   "politique": true,
   "qid": "Q29570183"
  },
+ "v2:aymeric caron": {
+  "description": "journaliste, écrivain et homme politique français",
+  "fonction_publique": true,
+  "nom": "Aymeric Caron",
+  "photo_fichier": "Paris - Salon du livre 2013 - Aymeric Caron 001.jpg",
+  "politique": true,
+  "qid": "Q2874956"
+ },
  "v2:bally bagayoko": {
   "description": "homme politique français",
   "fonction_publique": true,
@@ -688,6 +701,14 @@
   "qid": "Q583186"
  },
  "v2:benjamin millepied danseur": null,
+ "v2:benjamin morel": {
+  "description": "dirigeant français",
+  "fonction_publique": true,
+  "nom": "Benjamin Morel",
+  "photo_fichier": null,
+  "politique": false,
+  "qid": "Q59156542"
+ },
  "v2:benoit payan": {
   "description": "homme politique français",
   "fonction_publique": true,
@@ -848,6 +869,14 @@
   "politique": false,
   "qid": "Q118138898"
  },
+ "v2:christian cambon": {
+  "description": "homme politique français",
+  "fonction_publique": true,
+  "nom": "Christian Cambon",
+  "photo_fichier": "Christian Cambon-IMG 4075.jpg",
+  "politique": true,
+  "qid": "Q2965111"
+ },
  "v2:christophe bechu": {
   "description": "homme politique français",
   "fonction_publique": true,
@@ -900,6 +929,7 @@
   "politique": false,
   "qid": "Q47016801"
  },
+ "v2:corinne hermann": null,
  "v2:cyril coupaud": null,
  "v2:daniel baal": {
   "description": "homme d'affaires français",
@@ -1019,6 +1049,7 @@
   "politique": false,
   "qid": "Q5302352"
  },
+ "v2:duel chine etats unis": null,
  "v2:duel le pen melenchon": null,
  "v2:edition marabout": null,
  "v2:editions du seuil": null,
@@ -1175,6 +1206,22 @@
   "politique": false,
   "qid": "Q47467108"
  },
+ "v2:eric dupond moretti": {
+  "description": "avocat et homme politique français",
+  "fonction_publique": true,
+  "nom": "Éric Dupond-Moretti",
+  "photo_fichier": "Éric Dupond-Moretti, 2018 (cropped).jpg",
+  "politique": true,
+  "qid": "Q3591105"
+ },
+ "v2:eric kerrouche": {
+  "description": "homme politique et politologue français",
+  "fonction_publique": true,
+  "nom": "Éric Kerrouche",
+  "photo_fichier": "Eric Kerrouche en 2019.jpg",
+  "politique": true,
+  "qid": "Q40895328"
+ },
  "v2:eric naulleau": {
   "description": "essayiste, écrivain, chroniqueur et animateur français de radio et de télévision",
   "fonction_publique": false,
@@ -1207,6 +1254,7 @@
   "politique": true,
   "qid": "Q288477"
  },
+ "v2:erwan lestrohan": null,
  "v2:fabien gay": {
   "description": "homme politique français",
   "fonction_publique": true,
@@ -1309,6 +1357,14 @@
   "photo_fichier": "François Hollande - 2017 (27869823159) (cropped 2).jpg",
   "politique": true,
   "qid": "Q157"
+ },
+ "v2:francois lecointre": {
+  "description": "militaire français",
+  "fonction_publique": true,
+  "nom": "François Lecointre",
+  "photo_fichier": "François Lecointre (27116106159) (cropped).jpg",
+  "politique": true,
+  "qid": "Q33115691"
  },
  "v2:francois provost": {
   "description": "directeur général de Renault Group",
@@ -1524,6 +1580,7 @@
   "qid": "Q3106228"
  },
  "v2:gina hinojosa": null,
+ "v2:ginette kolinka": null,
  "v2:gisele halimi": null,
  "v2:giuliano da empoli": null,
  "v2:gregory doucet": {
@@ -1582,6 +1639,14 @@
   "politique": false,
   "qid": "Q63301813"
  },
+ "v2:haim korsia": {
+  "description": "grand rabbin de France",
+  "fonction_publique": true,
+  "nom": "Haïm Korsia",
+  "photo_fichier": "Haïm Korsia par Claude Truong-Ngoc octobre 2014.jpg",
+  "politique": false,
+  "qid": "Q3128924"
+ },
  "v2:hausse du smic": null,
  "v2:hayat el kaaouachi": null,
  "v2:helene denechere": null,
@@ -1635,6 +1700,7 @@
   "politique": true,
   "qid": "Q3147241"
  },
+ "v2:jackie kennedy": null,
  "v2:james talarico": null,
  "v2:jean brossier": null,
  "v2:jean christophe grange": {
@@ -1863,6 +1929,7 @@
   "politique": false,
   "qid": "Q119042990"
  },
+ "v2:john christopher rolland": null,
  "v2:john malkovich": null,
  "v2:jon ossoff": null,
  "v2:jonas haddad": {
@@ -1891,6 +1958,14 @@
  },
  "v2:jordi savall": null,
  "v2:julian jackson": null,
+ "v2:julie martinez": {
+  "description": "juriste française",
+  "fonction_publique": true,
+  "nom": "Julie Martinez",
+  "photo_fichier": "Julie Martinez - pro.jpg",
+  "politique": true,
+  "qid": "Q130336036"
+ },
  "v2:julien grenet": null,
  "v2:julien odoul": {
   "description": "homme politique français",
@@ -2244,6 +2319,7 @@
   "politique": false,
   "qid": "Q55258276"
  },
+ "v2:master poulet": null,
  "v2:mathieu kassovitz": {
   "description": "acteur, producteur, réalisateur et scénariste français",
   "fonction_publique": false,
@@ -2394,6 +2470,14 @@
   "qid": "Q28977139"
  },
  "v2:nabil diab": null,
+ "v2:nadia sollogoub": {
+  "description": "femme politique française",
+  "fonction_publique": true,
+  "nom": "Nadia Sollogoub",
+  "photo_fichier": "10.06.2025 Nadia Sollogoub - 54579568859.jpg",
+  "politique": true,
+  "qid": "Q41374046"
+ },
  "v2:natacha polony": {
   "description": "journaliste et essayiste française",
   "fonction_publique": true,
@@ -2493,6 +2577,14 @@
   "politique": true,
   "qid": "Q64776863"
  },
+ "v2:olivier dard": {
+  "description": null,
+  "fonction_publique": true,
+  "nom": "Olivier Dard",
+  "photo_fichier": null,
+  "politique": true,
+  "qid": "Q98229951"
+ },
  "v2:olivier faure": {
   "description": "homme politique français",
   "fonction_publique": true,
@@ -2517,6 +2609,7 @@
   "politique": true,
   "qid": "Q3351092"
  },
+ "v2:olivier houde": null,
  "v2:olivier nora editions": null,
  "v2:othman nasrou": {
   "description": "homme politique français",
@@ -2626,6 +2719,14 @@
   "politique": true,
   "qid": "Q106287381"
  },
+ "v2:philippe collin": {
+  "description": "paysan et syndicaliste français",
+  "fonction_publique": false,
+  "nom": "Philippe Collin",
+  "photo_fichier": null,
+  "politique": false,
+  "qid": "Q3379611"
+ },
  "v2:philippe geluck": null,
  "v2:philippe jaenada": {
   "description": "écrivain français",
@@ -2717,6 +2818,7 @@
  },
  "v2:point vous": null,
  "v2:poste de commandement jupiter": null,
+ "v2:pozo vous": null,
  "v2:president de la republique": null,
  "v2:president des etats unis": null,
  "v2:primaire ps": null,
@@ -2767,6 +2869,14 @@
   "politique": true,
   "qid": "Q3430759"
  },
+ "v2:richard malka": {
+  "description": "avocat français",
+  "fonction_publique": false,
+  "nom": "Richard Malka",
+  "photo_fichier": "Richard-Malka-portrait.jpg",
+  "politique": false,
+  "qid": "Q3431006"
+ },
  "v2:robert menard": {
   "description": "journaliste, essayiste et homme politique français",
   "fonction_publique": true,
@@ -2792,6 +2902,14 @@
   "qid": "Q30130489"
  },
  "v2:romain boulet": null,
+ "v2:roman kolinka": {
+  "description": "acteur et restaurateur français",
+  "fonction_publique": false,
+  "nom": "Roman Kolinka",
+  "photo_fichier": "Roman Kolinka Deauville 2019.jpg",
+  "politique": false,
+  "qid": "Q23816434"
+ },
  "v2:ronan le gleut": {
   "description": "homme politique français",
   "fonction_publique": true,
@@ -2878,6 +2996,14 @@
   "qid": "Q20089181"
  },
  "v2:sebastien malzieu": null,
+ "v2:sebastien martin": {
+  "description": "homme politique français",
+  "fonction_publique": true,
+  "nom": "Sébastien Martin",
+  "photo_fichier": "Visit of Sébastien Martin, French Minister Delegate for Industry, to the European Commission - 2025 (cropped).jpg",
+  "politique": true,
+  "qid": "Q63766436"
+ },
  "v2:segolene royal": {
   "description": "femme politique française",
   "fonction_publique": true,

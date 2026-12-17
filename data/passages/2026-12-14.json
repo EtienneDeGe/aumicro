@@ -1,0 +1,20 @@
+[
+  {
+    "heure": "20:25",
+    "emission": "bfm-100-mabrouk",
+    "personne": "eric-ciotti",
+    "fonction": "Maire de Nice",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/caa4f4ce-204d-4452-979a-00c6b11ff8e5/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=caa4f4ce-204d-4452-979a-00c6b11ff8e5&category=News&episode_published_at=2026-12-14T19%3A27%3A42&episode_title=%C3%89ric+Ciotti+invit%C3%A9+de+Sonia+Mabrouk+%E2%80%93+14%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "22:10",
+    "emission": "bfm-100-mabrouk",
+    "personne": "david-lisnard",
+    "fonction": "Candidat à la présidentielle",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/1afc75ca-e1b6-4d5d-aa0f-e430844033b1/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=1afc75ca-e1b6-4d5d-aa0f-e430844033b1&category=News&episode_published_at=2026-12-14T21%3A10%3A12&episode_title=Lisnard+%3A+le+candidat+que+personne+%22n%27a+vu+venir%22+%3F+%E2%80%93+14%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
+  }
+]
