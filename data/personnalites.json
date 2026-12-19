@@ -312,6 +312,12 @@
     "credit_photo": "Andrea Adriani © European Union 2022, CC BY-SA 4.0, Wikimedia Commons",
     "wikidata": "Q20020731"
   },
+  "elisabeth-guthmann": {
+    "nom": "Elisabeth Guthmann",
+    "photo": null,
+    "credit_photo": null,
+    "wikidata": null
+  },
   "emmanuel-gregoire": {
     "nom": "Emmanuel Grégoire",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Emmanuel_Gr%C3%A9goire_%2846632368425%29.jpg?width=240",
@@ -642,6 +648,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/JeanPhilippe_Tanguy.jpg?width=240",
     "credit_photo": "Rafaels06, CC BY-SA 4.0, Wikimedia Commons",
     "wikidata": "Q46138822"
+  },
+  "jeremie-patrier-leitus": {
+    "nom": "Jérémie Patrier-Leitus",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/20260210-P1350596_Patrier_Leitus_J%C3%A9r%C3%A9my_Wikipedia.jpg?width=240",
+    "credit_photo": "TrisHR, CC BY-SA 4.0, Wikimedia Commons",
+    "wikidata": "Q112641192"
   },
   "jerome-guedj": {
     "nom": "Jérôme Guedj",

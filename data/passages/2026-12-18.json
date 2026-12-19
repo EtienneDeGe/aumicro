@@ -1,0 +1,58 @@
+[
+  {
+    "heure": "08:13",
+    "emission": "e1-grande-interview",
+    "personne": "jeremie-patrier-leitus",
+    "fonction": "Député Horizons du Calvados et porte-parole d’Édouard Philippe",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/23835cf9-6369-4755-bfcd-77f6f1a2a79c.mp3?_=1797578884&ps=7dd2a532-d19a-46bb-9ac7-a5eefff10b62",
+    "voir": "https://www.youtube.com/watch?v=kdYeKSbK9WQ",
+    "statut": "confirme",
+    "animateur": "Romain Desarbres"
+  },
+  {
+    "heure": "08:20",
+    "emission": "inter-8h20",
+    "personne": "thomas-menage",
+    "fonction": "Porte-parole du Rassemblement national",
+    "ecouter": "https://www.radiofrance.fr/franceinter/podcasts/le-8h20-du-week-end/le-grand-entretien-du-vendredi-18-decembre-2026-2208940",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:25",
+    "emission": "lci-interview",
+    "personne": "sebastien-chenu",
+    "fonction": "Président du groupe RN à l'Assemblée nationale",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/988cd5b7-40cf-4099-a903-f1e4dc264ffe.mp3?_=1797595967",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "fi-830",
+    "personne": "charles-alloncle",
+    "fonction": "Député UDR de l’Hérault, porte-parole de Marine Le Pen",
+    "ecouter": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/budget-arcom-presidentielle-le-8h30-franceinfo-de-charles-alloncle_8313513.html",
+    "voir": "https://www.youtube.com/watch?v=nGSaVb4fJJA",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "sud-invite-politique",
+    "personne": "francois-xavier-bellamy",
+    "fonction": "Député européen et Vice-président des Républicains",
+    "ecouter": "https://www.sudradio.fr/emission/le-petit-dejeuner-politique-sudradio-800",
+    "voir": "https://www.youtube.com/watch?v=5MP7sCz0wGY",
+    "statut": "confirme",
+    "animateur": "Jacques Cardoze"
+  },
+  {
+    "heure": "11:00",
+    "emission": "rmc-face-aux-gg",
+    "personne": "elisabeth-guthmann",
+    "fonction": "Cofondatrice du collectif SOS Périscolaire",
+    "ecouter": "https://altice.simplecastaudio.com/75a38262-4f24-43a2-bee5-e3ce74641d20/episodes/f433b976-fa55-4805-bf7c-6ec49891d9ad/audio/128/default.mp3?aid=rss_feed&awCollectionId=75a38262-4f24-43a2-bee5-e3ce74641d20&awEpisodeId=f433b976-fa55-4805-bf7c-6ec49891d9ad&category=News&episode_published_at=2026-12-18T10%3A05%3A01&episode_title=Elisabeth+Guthmann+face+aux+GG+-+18%2F12&feed=MBdw4Qrw&network=&podcast_title=Les+Grandes+Gueules",
+    "voir": null,
+    "statut": "confirme"
+  }
+]

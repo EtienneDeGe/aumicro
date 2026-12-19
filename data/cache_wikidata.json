@@ -601,6 +601,7 @@
   "qid": "Q33106326"
  },
  "v2:apolline guillot": null,
+ "v2:apres fabio rampelli": null,
  "v2:armel le cleac h": {
   "description": "skipper français",
   "fonction_publique": false,
@@ -682,6 +683,7 @@
   "politique": true,
   "qid": "Q137612820"
  },
+ "v2:barbe bleue": null,
  "v2:benjamin ball": null,
  "v2:benjamin duhamel vous": null,
  "v2:benjamin haddad": {
@@ -1101,6 +1103,7 @@
   "politique": true,
   "qid": "Q20020731"
  },
+ "v2:elisabeth guthmann": null,
  "v2:elizabeth martichoux": {
   "description": "journaliste et animatrice de radio et télévision française",
   "fonction_publique": false,
@@ -1897,6 +1900,14 @@
   "politique": true,
   "qid": "Q3175020"
  },
+ "v2:jeremie patrier leitus": {
+  "description": "homme politique français",
+  "fonction_publique": true,
+  "nom": "Jérémie Patrier-Leitus",
+  "photo_fichier": "20260210-P1350596 Patrier Leitus Jérémy Wikipedia.jpg",
+  "politique": true,
+  "qid": "Q112641192"
+ },
  "v2:jerome clement": {
   "description": "personnalité du monde des médias et écrivain français",
   "fonction_publique": true,
@@ -1975,6 +1986,7 @@
   "politique": true,
   "qid": "Q41102798"
  },
+ "v2:juliette devaux": null,
  "v2:juliette mouellic": null,
  "v2:jury de clemence": null,
  "v2:jury de jean michel": null,
@@ -2169,6 +2181,7 @@
   "politique": false,
   "qid": "Q100154995"
  },
+ "v2:linda rousso": null,
  "v2:lluis quintana murci": {
   "description": "biologiste franco-espagnol",
   "fonction_publique": true,
@@ -2269,6 +2282,7 @@
   "politique": false,
   "qid": "Q1027750"
  },
+ "v2:mariane dubar": null,
  "v2:marie helene thoraval": {
   "description": "femme politique française",
   "fonction_publique": true,
@@ -3048,6 +3062,7 @@
   "qid": "Q111529069"
  },
  "v2:sophie godard": null,
+ "v2:souleymane bachir diagne": null,
  "v2:stephane audoin rouzeau": {
   "description": "historien français",
   "fonction_publique": true,
@@ -3189,6 +3204,7 @@
   "politique": true,
   "qid": "Q112650795"
  },
+ "v2:thomas menager": null,
  "v2:thomas pesquet": {
   "description": "astronaute français",
   "fonction_publique": true,
@@ -3292,6 +3308,7 @@
   "qid": "Q778977"
  },
  "v2:wild horse nine": null,
+ "v2:william sheller": null,
  "v2:xavier chardon": {
   "description": "directeur de société",
   "fonction_publique": false,
