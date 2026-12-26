@@ -213,11 +213,13 @@
  },
  "pos:Q104844640": "directeur des antennes et des programmes",
  "pos:Q105490190": "coprésidente ou coprésident",
+ "pos:Q106025087": "recteur-archiprêtre de Notre-Dame de Paris",
  "pos:Q106987409": "président-directeur du musée du Louvre",
  "pos:Q108399360": "directeur général adjoint",
  "pos:Q108552181": "président du musée d'Orsay",
  "pos:Q112671159": "président du directoire",
  "pos:Q113637637": "directeur général de l'enseignement scolaire",
+ "pos:Q1144278": "évêque diocésain",
  "pos:Q1162163": "directeur ou directrice",
  "pos:Q118436384": "directeur général d'Engie",
  "pos:Q121594": "professeur",
@@ -275,6 +277,7 @@
  "pos:Q428322": "président-directeur général ou présidente-directrice générale",
  "pos:Q47545033": "grand-rabbin de France",
  "pos:Q484876": "directeur général ou directrice générale",
+ "pos:Q52769526": "curé",
  "pos:Q5280566": "directeur de la communication",
  "pos:Q535645": "sherpa",
  "pos:Q55168644": "membre du conseil d'administration",
@@ -592,6 +595,14 @@
   "politique": true,
   "qid": "Q62976462"
  },
+ "v2:antoine lilti": {
+  "description": "historien français",
+  "fonction_publique": false,
+  "nom": "Antoine Lilti",
+  "photo_fichier": "Antoine Lilti (born 1972) in the video 'Antoine Lilti - L'illusion d'un monde commun'.png",
+  "politique": false,
+  "qid": "Q27310840"
+ },
  "v2:antoine saintoyant": {
   "description": "haut fonctionnaire",
   "fonction_publique": false,
@@ -641,6 +652,14 @@
   "politique": false,
   "qid": "Q139592055"
  },
+ "v2:arthur teboul": {
+  "description": "chanteur et poète français, né en 1987",
+  "fonction_publique": false,
+  "nom": "Arthur Teboul",
+  "photo_fichier": "Feu Chatterton.jpg",
+  "politique": false,
+  "qid": "Q67983713"
+ },
  "v2:august debouzy": null,
  "v2:aurelie trouve": {
   "description": "femme politique et militante altermondialiste française",
@@ -681,6 +700,14 @@
   "photo_fichier": "Bally Bagayoko at the Fête de l'Humanité 2026 (cropped).jpg",
   "politique": true,
   "qid": "Q137612820"
+ },
+ "v2:baptiste touverey": {
+  "description": "journaliste français",
+  "fonction_publique": false,
+  "nom": "Baptiste Touverey",
+  "photo_fichier": "Baptiste Touverey (born 1981) in the video 'Baptiste Touverey - Comme un tigre de feu'.png",
+  "politique": false,
+  "qid": "Q124861143"
  },
  "v2:benjamin ball": null,
  "v2:benjamin duhamel vous": null,
@@ -811,6 +838,7 @@
  },
  "v2:californie vous": null,
  "v2:canon francais": null,
+ "v2:capucine trochet": null,
  "v2:carole zerbib": null,
  "v2:catherine macgregor": {
   "description": "cheffe d'entreprise française",
@@ -868,6 +896,14 @@
   "photo_fichier": null,
   "politique": false,
   "qid": "Q118138898"
+ },
+ "v2:chloe charles": {
+  "description": "cheffe cuisinière",
+  "fonction_publique": false,
+  "nom": "Chloé Charles",
+  "photo_fichier": null,
+  "politique": false,
+  "qid": "Q107434917"
  },
  "v2:christian cambon": {
   "description": "homme politique français",
@@ -998,6 +1034,14 @@
   "qid": "Q3018808"
  },
  "v2:de sarkozy": null,
+ "v2:delphine batho": {
+  "description": "femme politique française",
+  "fonction_publique": true,
+  "nom": "Delphine Batho",
+  "photo_fichier": "Delphine Batho (cropped).png",
+  "politique": true,
+  "qid": "Q291385"
+ },
  "v2:delphine horvilleur": {
   "description": "femme rabbin, directrice de la rédaction du journal Tenou'a, essayiste française",
   "fonction_publique": true,
@@ -1255,6 +1299,14 @@
   "qid": "Q288477"
  },
  "v2:erwan lestrohan": null,
+ "v2:etienne guillet": {
+  "description": "évêque catholique français",
+  "fonction_publique": true,
+  "nom": "Étienne Guillet",
+  "photo_fichier": null,
+  "politique": false,
+  "qid": "Q112942239"
+ },
  "v2:fabien gay": {
   "description": "homme politique français",
   "fonction_publique": true,
@@ -1504,6 +1556,7 @@
   "politique": true,
   "qid": "Q30339350"
  },
+ "v2:gabriel lattanzio": null,
  "v2:gabriel zucman": {
   "description": "économiste français",
   "fonction_publique": false,
@@ -1512,6 +1565,7 @@
   "politique": false,
   "qid": "Q15811211"
  },
+ "v2:garry kasparov": null,
  "v2:gavin newsom": null,
  "v2:gavin newsom homme": null,
  "v2:geoffroy roux de bezieux": {
@@ -1647,9 +1701,25 @@
   "politique": false,
   "qid": "Q3128924"
  },
+ "v2:hanael el yousfi": {
+  "description": "réalisatrice et scénariste française",
+  "fonction_publique": false,
+  "nom": "Hanaël El Yousfi",
+  "photo_fichier": null,
+  "politique": false,
+  "qid": "Q141216446"
+ },
  "v2:hausse du smic": null,
  "v2:hayat el kaaouachi": null,
  "v2:helene denechere": null,
+ "v2:henri chalet": {
+  "description": "musicien français",
+  "fonction_publique": false,
+  "nom": "Henri Chalet",
+  "photo_fichier": "Henri Chalet.jpg",
+  "politique": false,
+  "qid": "Q15556425"
+ },
  "v2:henri guaino": {
   "description": "homme politique français",
   "fonction_publique": true,
@@ -2004,6 +2074,14 @@
   "politique": true,
   "qid": "Q98251165"
  },
+ "v2:karl olive": {
+  "description": "homme politique français",
+  "fonction_publique": true,
+  "nom": "Karl Olive",
+  "photo_fichier": "Karl Olive à Poissy.jpg",
+  "politique": true,
+  "qid": "Q3193433"
+ },
  "v2:l affaire bardella": null,
  "v2:l economiste david spector": null,
  "v2:l economiste gabriel zucman": null,
@@ -2269,6 +2347,14 @@
   "politique": false,
   "qid": "Q1027750"
  },
+ "v2:marie gariazzo": {
+  "description": "dirigeante française, dirigeante de l'institut d'opinion français IFOP",
+  "fonction_publique": false,
+  "nom": "Marie Gariazzo",
+  "photo_fichier": null,
+  "politique": false,
+  "qid": "Q63177928"
+ },
  "v2:marie helene thoraval": {
   "description": "femme politique française",
   "fonction_publique": true,
@@ -2352,6 +2438,7 @@
   "politique": true,
   "qid": "Q30343128"
  },
+ "v2:matteo caranta": null,
  "v2:matthieu pigasse": {
   "description": "homme d'affaires français",
   "fonction_publique": true,
@@ -2402,6 +2489,14 @@
   "photo_fichier": "Melissa Bell .jpg",
   "politique": false,
   "qid": "Q65124498"
+ },
+ "v2:mgr patrick chauvet": {
+  "description": "prélat, prédicateur et théologien catholique français",
+  "fonction_publique": true,
+  "nom": "Patrick Chauvet",
+  "photo_fichier": "Mgr Patrick Chauvet in 2013.jpg",
+  "politique": false,
+  "qid": "Q3369331"
  },
  "v2:michael darmon": {
   "description": "journaliste français",
@@ -2830,6 +2925,7 @@
   "politique": true,
   "qid": "Q106020252"
  },
+ "v2:proces rn": null,
  "v2:professeur antoine flahault": null,
  "v2:public senat": null,
  "v2:quai d orsay": null,

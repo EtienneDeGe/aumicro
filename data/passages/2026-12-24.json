@@ -1,0 +1,57 @@
+[
+  {
+    "heure": "07:40",
+    "emission": "rtl-invite-7h40",
+    "personne": "eric-coquerel",
+    "fonction": "Député LFI de Seine-Saint-Denis",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/173df801-3c4a-40cb-be47-e4db606cc969.mp3?_=1798095781",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "07:50",
+    "emission": "inter-7h50",
+    "personne": "herve-marseille",
+    "fonction": "Sénateur des Hauts-de-Seine et Président de l'UDI",
+    "ecouter": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-7h50/l-invite-de-7h50-du-jeudi-24-decembre-2026-9536658",
+    "voir": "https://www.youtube.com/watch?v=6qAX29s72OQ",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:13",
+    "emission": "e1-grande-interview",
+    "personne": "karl-olive",
+    "fonction": "Député Ensemble",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/2ed233e7-c410-49f6-bd46-a5757b4e50f1.mp3?_=1798097762&ps=7dd2a532-d19a-46bb-9ac7-a5eefff10b62",
+    "voir": "https://www.youtube.com/watch?v=gRia7qqWM48",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:25",
+    "emission": "lci-interview",
+    "personne": "henri-guaino",
+    "fonction": "Ancien conseiller de Nicolas Sarkozy",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/5b673eae-3883-4b64-9da6-6baadbf3569a.mp3?_=1798113463",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "fi-830",
+    "personne": "jean-didier-berger",
+    "fonction": "Ministre délégué auprès du ministre de l'Intérieur",
+    "ecouter": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/menace-terroriste-cyberattaque-le-8h30-franceinfo-de-jean-didier-berger_8314632.html",
+    "voir": "https://www.youtube.com/watch?v=EaHnTK02OYg",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "sud-invite-politique",
+    "personne": "delphine-batho",
+    "fonction": "Candidate Génération Écologie à l'élection présidentielle, députée des Deux-Sèvres",
+    "ecouter": "https://www.sudradio.fr/emission/le-petit-dejeuner-politique-sudradio-804",
+    "voir": "https://www.youtube.com/watch?v=2JNKxJXcHa0",
+    "statut": "confirme",
+    "animateur": "Benjamin Glaise"
+  }
+]
