@@ -275,6 +275,12 @@
     "credit_photo": "U.S. Army photo by Staff Sgt. Catessa Palone, Public domain, Wikimedia Commons",
     "wikidata": "Q63313478"
   },
+  "delphine-batho": {
+    "nom": "Delphine Batho",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Delphine_Batho_%28cropped%29.png?width=240",
+    "credit_photo": "DeuxSevres79, CC BY-SA 4.0, Wikimedia Commons",
+    "wikidata": "Q291385"
+  },
   "dominique-de-villepin": {
     "nom": "Dominique de Villepin",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Dominique_de_Villepin_%282010%29.jpg?width=240",
@@ -684,6 +690,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Karim_Bouamrane_en_2026.jpg?width=240",
     "credit_photo": "Oumma, CC BY 4.0, Wikimedia Commons",
     "wikidata": "Q98251165"
+  },
+  "karl-olive": {
+    "nom": "Karl Olive",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Olive_%C3%A0_Poissy.jpg?width=240",
+    "credit_photo": "romblue, CC BY 3.0, Wikimedia Commons",
+    "wikidata": "Q3193433"
   },
   "lamia-el-aaraje": {
     "nom": "Lamia El Aaraje",
