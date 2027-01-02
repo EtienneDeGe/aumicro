@@ -249,7 +249,9 @@
  "pos:Q2406696": "conseiller de tribunal administratif",
  "pos:Q2420458": "président ou présidente d'université",
  "pos:Q25293347": "ambassadeur de France au Royaume-Uni",
+ "pos:Q25293432": "ambassadeur de France aux États-Unis",
  "pos:Q25293795": "ambassadeur de France en Israël",
+ "pos:Q25294348": "représentant permanent de la France aux Nations unies",
  "pos:Q2534525": "président ou présidente du conseil d'administration",
  "pos:Q25378518": "directeur général délégué ou directrice générale déléguée",
  "pos:Q25917777": "procureur de la République près le tribunal judiciaire de Paris",
@@ -401,6 +403,7 @@
   "politique": false,
   "qid": "Q2829769"
  },
+ "v2:albane leprince": null,
  "v2:albert dupontel": {
   "description": "acteur, réalisateur et scénariste de cinéma français",
   "fonction_publique": false,
@@ -543,6 +546,7 @@
   "politique": false,
   "qid": "Q2851173"
  },
+ "v2:anthony samrani": null,
  "v2:antoine arnault": {
   "description": "homme d'affaires français",
   "fonction_publique": true,
@@ -774,6 +778,14 @@
   "politique": true,
   "qid": "Q127275063"
  },
+ "v2:boris vallaud": {
+  "description": "homme politique français",
+  "fonction_publique": true,
+  "nom": "Boris Vallaud",
+  "photo_fichier": "Boris Vallaud en 2023.jpg",
+  "politique": true,
+  "qid": "Q29021094"
+ },
  "v2:bourdin media": null,
  "v2:british academy": null,
  "v2:bruno belin": {
@@ -930,6 +942,7 @@
   "qid": "Q47016801"
  },
  "v2:corinne hermann": null,
+ "v2:corinne pellissier": null,
  "v2:cyril coupaud": null,
  "v2:daniel baal": {
   "description": "homme d'affaires français",
@@ -1255,6 +1268,14 @@
   "qid": "Q288477"
  },
  "v2:erwan lestrohan": null,
+ "v2:estelle youssouffa": {
+  "description": "femme politique française",
+  "fonction_publique": true,
+  "nom": "Estelle Youssouffa",
+  "photo_fichier": "Estelle Youssouffa (cropped).png",
+  "politique": true,
+  "qid": "Q107449933"
+ },
  "v2:fabien gay": {
   "description": "homme politique français",
   "fonction_publique": true,
@@ -1295,6 +1316,14 @@
   "photo_fichier": "Fabrice Luchini 2010.jpg",
   "politique": false,
   "qid": "Q620118"
+ },
+ "v2:farid vahid": {
+  "description": "politologue franco-iranien",
+  "fonction_publique": false,
+  "nom": "Farid Vahid",
+  "photo_fichier": null,
+  "politique": false,
+  "qid": "Q138042669"
  },
  "v2:festival de cannes": null,
  "v2:florence sabatier": null,
@@ -1538,6 +1567,14 @@
   "politique": false,
   "qid": "Q104640831"
  },
+ "v2:gerard araud": {
+  "description": "diplomate français",
+  "fonction_publique": true,
+  "nom": "Gérard Araud",
+  "photo_fichier": "Gérard Araud 2011 (cropped).jpg",
+  "politique": false,
+  "qid": "Q1558943"
+ },
  "v2:gerard davet": {
   "description": "journaliste français",
   "fonction_publique": false,
@@ -1649,6 +1686,14 @@
  },
  "v2:hausse du smic": null,
  "v2:hayat el kaaouachi": null,
+ "v2:heidi sevestre": {
+  "description": "glaciologue française",
+  "fonction_publique": false,
+  "nom": "Heidi Sevestre",
+  "photo_fichier": "IMG-20160706-WA0002 (2).jpg",
+  "politique": false,
+  "qid": "Q75950681"
+ },
  "v2:helene denechere": null,
  "v2:henri guaino": {
   "description": "homme politique français",
@@ -1701,6 +1746,14 @@
   "qid": "Q3147241"
  },
  "v2:jackie kennedy": null,
+ "v2:jacqueline bloch": {
+  "description": "physicienne française spécialiste des nanosciences",
+  "fonction_publique": false,
+  "nom": "Jacqueline Bloch",
+  "photo_fichier": "Jacqueline Bloch.jpg",
+  "politique": false,
+  "qid": "Q30005864"
+ },
  "v2:james talarico": null,
  "v2:jean brossier": null,
  "v2:jean christophe grange": {
@@ -1864,6 +1917,7 @@
   "politique": true,
   "qid": "Q139614944"
  },
+ "v2:jean philippe monfort": null,
  "v2:jean philippe tangu": null,
  "v2:jean philippe tanguy": {
   "description": "Homme politique français",
@@ -2009,6 +2063,7 @@
  "v2:l economiste gabriel zucman": null,
  "v2:l ecrivain bernard henri levy": null,
  "v2:l historien david colon": null,
+ "v2:l historien jean garrigues": null,
  "v2:l interview d amelie carrouer": null,
  "v2:l interview de sehla bougriou": null,
  "v2:l invite d anne sophie lapix": null,
@@ -2486,6 +2541,14 @@
   "politique": false,
   "qid": "Q941949"
  },
+ "v2:nathalie azoulai": {
+  "description": "écrivaine française",
+  "fonction_publique": false,
+  "nom": "Nathalie Azoulai",
+  "photo_fichier": "Nathalie Azoulai.jpg",
+  "politique": false,
+  "qid": "Q3336535"
+ },
  "v2:nathalie goulet": {
   "description": "femme politique française",
   "fonction_publique": true,
@@ -2776,6 +2839,14 @@
   "politique": false,
   "qid": "Q119371796"
  },
+ "v2:pierre gagnaire": {
+  "description": "chef cuisinier français",
+  "fonction_publique": false,
+  "nom": "Pierre Gagnaire",
+  "photo_fichier": "L'équipe Côté Chic aux côtés de Pierre Gagnaire.jpg",
+  "politique": false,
+  "qid": "Q2244569"
+ },
  "v2:pierre gentine": {
   "description": null,
   "fonction_publique": false,
@@ -2830,6 +2901,7 @@
   "politique": true,
   "qid": "Q106020252"
  },
+ "v2:proces rn": null,
  "v2:professeur antoine flahault": null,
  "v2:public senat": null,
  "v2:quai d orsay": null,
@@ -2901,6 +2973,7 @@
   "politique": true,
   "qid": "Q30130489"
  },
+ "v2:roma elastica": null,
  "v2:romain boulet": null,
  "v2:roman kolinka": {
   "description": "acteur et restaurateur français",
@@ -3123,6 +3196,7 @@
   "politique": false,
   "qid": "Q353514"
  },
+ "v2:tempete eric": null,
  "v2:thibault de montbrial": {
   "description": "avocat français",
   "fonction_publique": false,
@@ -3323,6 +3397,14 @@
   "photo_fichier": "Yasmina-reza.jpg",
   "politique": false,
   "qid": "Q297794"
+ },
+ "v2:yoann gillet": {
+  "description": "homme politique français",
+  "fonction_publique": true,
+  "nom": "Yoann Gillet",
+  "photo_fichier": "Yoann Gillet.jpg",
+  "politique": true,
+  "qid": "Q58177508"
  },
  "v2:yonathan arfi": {
   "description": "chef d'entreprise français, militant associatif, président du Conseil représentatif des institutions juives de France (CRIF)",

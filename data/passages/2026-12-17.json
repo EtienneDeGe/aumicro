@@ -62,5 +62,23 @@
     "voir": "https://www.youtube.com/watch?v=hx2faHpdTsk",
     "statut": "confirme",
     "animateur": "Jacques Cardoze"
+  },
+  {
+    "heure": "19:20",
+    "emission": "bfm-100-mabrouk",
+    "personne": "marine-le-pen",
+    "fonction": "Candidate RN à la présidentielle présidente du groupe RN à l'Assemblée nationale",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/548c5736-0e19-4e6e-826a-75eb71c3341b/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=548c5736-0e19-4e6e-826a-75eb71c3341b&category=News&episode_published_at=2026-12-17T18%3A24%3A53&episode_title=Le+Pen+%3A+peut-on+entrer+%C3%A0+l%27Elys%C3%A9e+%22un+boulet+au+pied%22+%3F+%E2%80%93+17%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "20:55",
+    "emission": "bfm-100-mabrouk",
+    "personne": "michel-barnier",
+    "fonction": "Ancien Premier Ministre, député LR de Paris",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/152f21c6-f5b3-42e7-a089-50059d410881/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=152f21c6-f5b3-42e7-a089-50059d410881&category=News&episode_published_at=2026-12-17T19%3A59%3A21&episode_title=Michel+Barnier+%3A+%22Ma+droite+%C3%A0+moi%2C+elle+vient+du+gaullisme%22+%E2%80%93+17%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
   }
 ]

@@ -1,0 +1,76 @@
+[
+  {
+    "heure": "07:40",
+    "emission": "rtl-invite-7h40",
+    "personne": "l-historien-jean-garrigues",
+    "fonction": "Professeur d'histoire contemporaine et président de la Commission internationale d'histoire des assemblées",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/ce5f6d36-3103-4696-8f5d-a4b33571a451.mp3?_=1798700581",
+    "voir": "https://www.youtube.com/watch?v=cBDj0NgcMPc",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:13",
+    "emission": "e1-grande-interview",
+    "personne": "sylvain-maillard",
+    "fonction": "Député Ensemble Pour la République de Paris",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/a2cb9e1b-d94c-4d61-b62c-45bc0e9cd47c.mp3?_=1798707728&ps=7dd2a532-d19a-46bb-9ac7-a5eefff10b62",
+    "voir": "https://www.youtube.com/watch?v=fSyEp1GIBi8",
+    "statut": "confirme",
+    "animateur": "Elodie Huchard"
+  },
+  {
+    "heure": "08:20",
+    "emission": "inter-8h20",
+    "personne": "anthony-samrani",
+    "fonction": "Directeur de la rédaction de L’Orient-Le Jour, Pascal Confavreux, porte-parole du ministère des Affaires étrangères",
+    "ecouter": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/le-grand-entretien-interactivite-du-jeudi-31-decembre-2026-4710400",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:25",
+    "emission": "lci-interview",
+    "personne": "yoann-gillet",
+    "fonction": "Député Rassemblement national",
+    "ecouter": "https://audio.audiomeans.fr/file/OXGADyGXgY/3fbd7311-9815-4fb3-8017-c6de1be611e3.mp3?_=1798719698",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "fi-830",
+    "personne": "ian-brossat",
+    "fonction": "Sénateur de Paris et porte-parole du parti communiste français",
+    "ecouter": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/frappes-americaines-a-cuba-relations-avec-jean-luc-melenchon-avenir-du-bhv-le-8h30-franceinfo-de-ian-brossat_8314803.html",
+    "voir": "https://www.youtube.com/watch?v=7W2NSUUQCiM",
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:30",
+    "emission": "sud-invite-politique",
+    "personne": "estelle-youssouffa",
+    "fonction": "Députée LIOT de Mayotte",
+    "ecouter": "https://www.sudradio.fr/emission/le-petit-dejeuner-politique-sudradio-809",
+    "voir": "https://www.youtube.com/watch?v=p7W6P9O7WYo",
+    "statut": "confirme",
+    "animateur": "Jean-François Achilli"
+  },
+  {
+    "heure": "19:45",
+    "emission": "bfm-100-mabrouk",
+    "personne": "marine-le-pen",
+    "fonction": "Candidate RN à la présidentielle présidente du groupe RN à l'Assemblée nationale",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/89912960-79b4-49fa-a93b-ec4591a7b93d/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=89912960-79b4-49fa-a93b-ec4591a7b93d&category=News&episode_published_at=2026-12-31T18%3A39%3A44&episode_title=Le+Pen%2C+Lisnard%2C+M%C3%A9lenchon+%3A+cap+sur+2027...+%E2%80%93+30%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "21:25",
+    "emission": "bfm-100-mabrouk",
+    "personne": "emmanuel-macron",
+    "fonction": "Homme d'état français",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/8433b568-6b43-42a5-b81f-006c6f2c3f63/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=8433b568-6b43-42a5-b81f-006c6f2c3f63&category=News&episode_published_at=2026-12-31T20%3A25%3A11&episode_title=Emmanuel+Macron+%3A+%22Le+temps+passera%2C+l%27histoire+jugera%22+%E2%80%93+31%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "heure": "07:50",
+    "emission": "inter-7h50-we",
+    "personne": "farid-vahid",
+    "fonction": "Codirecteur de l’Observatoire de l’Afrique du Nord et du Moyen-Orient à la Fondation Jean-Jaurès",
+    "ecouter": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-7h50/l-invite-de-7h50-du-we-du-samedi-02-janvier-2027-1066794",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "08:20",
+    "emission": "inter-8h20-we",
+    "personne": "gerard-araud",
+    "fonction": "Ancien ambassadeur de France aux États-Unis",
+    "ecouter": "https://www.radiofrance.fr/franceinter/podcasts/le-8h20-du-week-end/le-grand-entretien-du-samedi-02-janvier-2027-6393781",
+    "voir": null,
+    "statut": "confirme"
+  }
+]

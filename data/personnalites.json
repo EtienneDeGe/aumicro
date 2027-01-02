@@ -65,6 +65,12 @@
     "credit_photo": null,
     "wikidata": "Q2851173"
   },
+  "anthony-samrani": {
+    "nom": "Anthony Samrani",
+    "photo": null,
+    "credit_photo": null,
+    "wikidata": null
+  },
   "antoine-bristielle": {
     "nom": "Antoine Bristielle",
     "photo": null,
@@ -160,6 +166,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Photo_Bertrand_Dupont_2026.jpg?width=240",
     "credit_photo": "Wikimedia Commons",
     "wikidata": "Q127275063"
+  },
+  "boris-vallaud": {
+    "nom": "Boris Vallaud",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Boris_Vallaud_en_2023.jpg?width=240",
+    "credit_photo": "Bloody-libu, CC BY-SA 4.0, Wikimedia Commons",
+    "wikidata": "Q29021094"
   },
   "bruno-belin": {
     "nom": "Bruno Belin",
@@ -378,6 +390,12 @@
     "credit_photo": "Anh De France, CC0, Wikimedia Commons",
     "wikidata": "Q288477"
   },
+  "estelle-youssouffa": {
+    "nom": "Estelle Youssouffa",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Estelle_Youssouffa_%28cropped%29.png?width=240",
+    "credit_photo": "TSANGATV, CC BY 3.0, Wikimedia Commons",
+    "wikidata": "Q107449933"
+  },
   "fabien-gay": {
     "nom": "Fabien Gay",
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Fabien_Gay_s%C3%A9nateur_communiste_%28cropped%29.png?width=240",
@@ -395,6 +413,12 @@
     "photo": null,
     "credit_photo": null,
     "wikidata": "Q120169860"
+  },
+  "farid-vahid": {
+    "nom": "Farid Vahid",
+    "photo": null,
+    "credit_photo": null,
+    "wikidata": "Q138042669"
   },
   "franck-leroy": {
     "nom": "Franck Leroy",
@@ -492,6 +516,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A9rald_Darmanin_in_2022.jpg?width=240",
     "credit_photo": "UK Home Office, CC BY 2.5, Wikimedia Commons",
     "wikidata": "Q3123610"
+  },
+  "gerard-araud": {
+    "nom": "Gérard Araud",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C3%A9rard_Araud_2011_%28cropped%29.jpg?width=240",
+    "credit_photo": "Clergier, CC BY-SA 3.0, Wikimedia Commons",
+    "wikidata": "Q1558943"
   },
   "gerard-larcher": {
     "nom": "Gérard Larcher",
@@ -684,6 +714,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Karim_Bouamrane_en_2026.jpg?width=240",
     "credit_photo": "Oumma, CC BY 4.0, Wikimedia Commons",
     "wikidata": "Q98251165"
+  },
+  "l-historien-jean-garrigues": {
+    "nom": "L'historien Jean Garrigues",
+    "photo": null,
+    "credit_photo": null,
+    "wikidata": null
   },
   "lamia-el-aaraje": {
     "nom": "Lamia El Aaraje",
@@ -1232,6 +1268,12 @@
     "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Yannick_Jadot%2C_2014_%28cropped%29.jpg?width=240",
     "credit_photo": "greensefa, CC BY 2.0, Wikimedia Commons",
     "wikidata": "Q441791"
+  },
+  "yoann-gillet": {
+    "nom": "Yoann Gillet",
+    "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Yoann_Gillet.jpg?width=240",
+    "credit_photo": "TrisHR, CC BY-SA 4.0, Wikimedia Commons",
+    "wikidata": "Q58177508"
   },
   "yonathan-arfi": {
     "nom": "Yonathan Arfi",
