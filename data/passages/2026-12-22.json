@@ -1,0 +1,20 @@
+[
+  {
+    "heure": "19:55",
+    "emission": "bfm-100-mabrouk",
+    "personne": "david-lisnard",
+    "fonction": "Candidat à la présidentielle",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/3b1ece05-2d65-4db7-b061-6157887a6937/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=3b1ece05-2d65-4db7-b061-6157887a6937&category=News&episode_published_at=2026-12-22T18%3A57%3A44&episode_title=David+Lisnard+%3A+meilleur+candidat+de+la+droite+%3F+%E2%80%93+22%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
+  },
+  {
+    "heure": "21:15",
+    "emission": "bfm-100-mabrouk",
+    "personne": "marine-le-pen",
+    "fonction": "Candidate RN à la présidentielle présidente du groupe RN à l'Assemblée nationale",
+    "ecouter": "https://altice.simplecastaudio.com/1b175f1d-599b-4b71-9fd8-4d52ecb05fc7/episodes/3a13d405-7c72-44cb-b27a-0e5fdbf9f556/audio/128/default.mp3?aid=rss_feed&awCollectionId=1b175f1d-599b-4b71-9fd8-4d52ecb05fc7&awEpisodeId=3a13d405-7c72-44cb-b27a-0e5fdbf9f556&category=News&episode_published_at=2026-12-22T20%3A17%3A11&episode_title=Le+porte-parole+de+la+campagne+de+Le+Pen+sur+BFMTV+%E2%80%93+22%2F12&feed=c2TGFkfx&network=228028218708&podcast_title=100%25+Mabrouk",
+    "voir": null,
+    "statut": "confirme"
+  }
+]
